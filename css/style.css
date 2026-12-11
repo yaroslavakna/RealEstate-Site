@@ -369,25 +369,31 @@ p {
 .consultation-button {
     display: inline-flex;
     align-items: center;
-    gap: 18px;
-    padding: 13px 22px;
+    justify-content: center;
+    gap: 20px;
+    padding: 14px 25px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--color-background);
-    background: var(--color-accent);
-    border: 1px solid var(--color-accent);
-    border-radius: 3px;
-    transition: background var(--transition-fast), color var(--transition-fast);
+    color: #F6F7F4;
+    background: #1E4638;
+    border: 1px solid #1E4638;
+    border-radius: 50px;
+    transition: all 0.3s ease;
 }
 
 .consultation-button span {
-    font-size: 17px;
+    font-size: 18px;
     line-height: 1;
+    transition: transform 0.3s ease;
 }
 
 .consultation-button:hover {
-    background: transparent;
-    color: var(--color-background);
+    background: #4D7C6B;
+    border-color: #4D7C6B;
+}
+
+.consultation-button:hover span {
+    transform: translateX(4px);
 }
 
 .phone-icon {
