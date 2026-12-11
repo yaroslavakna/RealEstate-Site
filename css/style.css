@@ -1107,8 +1107,12 @@ p {
 
 .services-slider-wrap {
     position: relative;
+    overflow: visible;
 }
 
+.services-arrow {
+    top: 50%;
+}
 .services-slider {
     display: flex;
     gap: 18px;
