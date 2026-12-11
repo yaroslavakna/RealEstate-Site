@@ -1136,6 +1136,7 @@ mask-image: linear-gradient(
     black 98%,
     var(--fade-right, black) 100%
 );
+}
 
 .services-slider::-webkit-scrollbar {
     display: none;
