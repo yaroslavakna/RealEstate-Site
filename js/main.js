@@ -68,7 +68,5 @@ const updateServiceArrows = () => {
     servicesSlider.addEventListener("scroll", updateServiceArrows);
 
     window.addEventListener("resize", updateServiceArrows);
-
-    servicesPrev.hidden = true;
 updateServiceArrows();
 }
