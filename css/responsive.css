@@ -73,3 +73,23 @@
         min-height: 150px;
     }
 }
+
+@media (max-width: 768px) {
+    .service-card {
+        flex-basis: 235px;
+        min-height: 290px;
+    }
+
+    .services-arrow {
+        width: 40px;
+        height: 40px;
+    }
+
+    .services-prev {
+        left: -10px;
+    }
+
+    .services-next {
+        right: -10px;
+    }
+}
