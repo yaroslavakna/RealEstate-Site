@@ -1077,8 +1077,8 @@ p {
     background: linear-gradient(
         90deg,
         transparent,
-        rgba(30, 70, 56, 0.2) 15%,
-        rgba(30, 70, 56, 0.2) 85%,
+        rgba(30, 70, 56, 0.45) 15%,
+        rgba(30, 70, 56, 0.45) 85%,
         transparent
     );
 
