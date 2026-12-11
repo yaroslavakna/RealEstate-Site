@@ -1114,20 +1114,20 @@ p {
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     padding: 5px 2px 20px;
-   -webkit-mask-image: linear-gradient(
+ -webkit-mask-image: linear-gradient(
     to right,
-    transparent 0%,
+    var(--fade-left, black) 0%,
     black 5%,
     black 95%,
-    transparent 100%
+    var(--fade-right, black) 100%
 );
 
 mask-image: linear-gradient(
     to right,
-    transparent 0%,
+    var(--fade-left, black) 0%,
     black 5%,
     black 95%,
-    transparent 100%
+    var(--fade-right, black) 100%
 );
 }
 
