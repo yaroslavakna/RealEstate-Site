@@ -26,12 +26,11 @@
     .about {
         padding: 80px 0;
     }
-
-    .about-intro {
-        grid-template-columns: 1fr;
-        gap: 45px;
-        margin-bottom: 85px;
-    }
+.about-intro {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    margin-bottom: 55px;
+}
 
     .about-image {
         height: 420px;
