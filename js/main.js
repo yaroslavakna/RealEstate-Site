@@ -15,17 +15,8 @@ const updateServiceArrows = () => {
 
     const currentScroll = servicesSlider.scrollLeft;
 
-    if (currentScroll <= 5) {
-        servicesPrev.style.display = "none";
-    } else {
-        servicesPrev.style.display = "flex";
-    }
-
-    if (currentScroll >= maxScroll - 5) {
-        servicesNext.style.display = "none";
-    } else {
-        servicesNext.style.display = "flex";
-    }
+    servicesPrev.hidden = currentScroll <= 5;
+    servicesNext.hidden = maxScroll <= 5 || currentScroll >= maxScroll - 5;
 };
 
     const moveServices = (direction) => {
