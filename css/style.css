@@ -1241,3 +1241,35 @@ p {
 .services-arrow[hidden] {
     display: none !important;
 }
+/* ABOUT — ABSTRACT LIQUID */
+
+.about {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.about .container {
+    position: relative;
+    overflow: visible;
+}
+
+.about-liquid {
+    position: absolute;
+    top: 300px;
+    right: calc((100vw - 100%) / -2);
+    width: 100vw;
+    height: 1100px;
+
+    z-index: 0;
+    pointer-events: none;
+    overflow: visible;
+}
+
+/* Content above the liquid */
+
+.about-intro,
+.services-slider-section {
+    position: relative;
+    z-index: 1;
+}
