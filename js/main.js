@@ -69,5 +69,6 @@ if (servicesSlider && servicesNext && servicesPrev) {
 
     window.addEventListener("resize", updateServiceArrows);
 
-    updateServiceArrows();
+    servicesPrev.hidden = true;
+updateServiceArrows();
 }
