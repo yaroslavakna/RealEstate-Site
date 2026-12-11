@@ -779,3 +779,12 @@ p {
 .about-link span {
     font-size: 18px;
 }
+/* ABOUT — REVERSE LAYOUT */
+
+.about-content {
+    order: 1;
+}
+
+.about-image {
+    order: 2;
+}
