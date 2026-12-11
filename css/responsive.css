@@ -93,3 +93,12 @@
         right: -10px;
     }
 }
+@media (max-width: 768px) {
+    .about-liquid {
+        top: 420px;
+        right: -45vw;
+        width: 145vw;
+        height: 900px;
+        opacity: 0.8;
+    }
+}
