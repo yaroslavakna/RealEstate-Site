@@ -971,7 +971,7 @@ p {
     grid-template-columns: 1fr 0.9fr;
     align-items: center;
     gap: 90px;
-    margin-bottom: 130px;
+    margin-bottom: 65px;
 }
 
 .about-image {
@@ -1058,9 +1058,29 @@ p {
 }
 
 /* MAIN SERVICES */
-
 .main-services {
-    margin-bottom: 115px;
+    position: relative;
+    margin-bottom: 100px;
+    padding-top: 65px;
+}
+
+.main-services::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 4%;
+    width: 92%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(30, 70, 56, 0.2) 15%,
+        rgba(30, 70, 56, 0.2) 85%,
+        transparent
+    );
+
+    filter: blur(0.4px);
 }
 
 .main-services-grid {
@@ -1183,4 +1203,27 @@ p {
     color: #68716C;
     font-size: 11px;
     line-height: 1.7;
+}
+/* FURTHER SUPPORT HEADING */
+
+.additional-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.additional-heading .section-eyebrow {
+    margin-bottom: 0;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    color: var(--color-secondary);
+}
+
+.additional-heading p {
+    color: #68716C;
+    font-size: 12px;
+    line-height: 1.6;
 }
