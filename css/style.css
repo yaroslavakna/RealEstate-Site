@@ -675,6 +675,7 @@ p {
     position: relative;
     height: 650px;
     overflow: hidden;
+   border-radius: 18px;
 }
 
 .about-image img {
