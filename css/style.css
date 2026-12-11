@@ -1238,6 +1238,7 @@ p {
     right: -20px;
 }
 
-.services-arrow[hidden] {
+.services-prev[hidden],
+.services-next[hidden] {
     display: none !important;
 }
