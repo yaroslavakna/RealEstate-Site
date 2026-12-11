@@ -15,8 +15,21 @@ const updateServiceArrows = () => {
 
     const currentScroll = servicesSlider.scrollLeft;
 
-    servicesPrev.hidden = currentScroll <= 5;
-    servicesNext.hidden = maxScroll <= 5 || currentScroll >= maxScroll - 5;
+    const isAtStart = currentScroll <= 5;
+    const isAtEnd = currentScroll >= maxScroll - 5;
+
+    servicesPrev.hidden = isAtStart;
+    servicesNext.hidden = maxScroll <= 5 || isAtEnd;
+
+    servicesSlider.style.setProperty(
+        "--fade-left",
+        isAtStart ? "black" : "transparent"
+    );
+
+    servicesSlider.style.setProperty(
+        "--fade-right",
+        isAtEnd ? "black" : "transparent"
+    );
 };
 
     const moveServices = (direction) => {
