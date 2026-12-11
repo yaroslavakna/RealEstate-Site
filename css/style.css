@@ -1073,6 +1073,7 @@ p {
     left: 4%;
     width: 92%;
     height: 1px;
+
     background: linear-gradient(
         90deg,
         transparent,
@@ -1080,6 +1081,8 @@ p {
         rgba(30, 70, 56, 0.2) 85%,
         transparent
     );
+
+    z-index: -1;
 }
 
 .services-slider-header {
@@ -1279,6 +1282,7 @@ mask-image: linear-gradient(
     z-index: 0;
     pointer-events: none;
     overflow: visible;
+   z-index: 0;
 }
 
 /* Content above the liquid */
