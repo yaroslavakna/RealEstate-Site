@@ -8,16 +8,25 @@ if (servicesSlider && servicesNext && servicesPrev) {
 
     const getCards = () =>
         Array.from(servicesSlider.querySelectorAll(".service-card"));
+    
+const updateServiceArrows = () => {
+    const maxScroll =
+        servicesSlider.scrollWidth - servicesSlider.clientWidth;
 
-    const updateServiceArrows = () => {
-        const maxScroll =
-            servicesSlider.scrollWidth - servicesSlider.clientWidth;
+    const currentScroll = servicesSlider.scrollLeft;
 
-        const currentScroll = servicesSlider.scrollLeft;
+    if (currentScroll <= 5) {
+        servicesPrev.style.display = "none";
+    } else {
+        servicesPrev.style.display = "flex";
+    }
 
-        servicesPrev.hidden = currentScroll <= 2;
-        servicesNext.hidden = currentScroll >= maxScroll - 2;
-    };
+    if (currentScroll >= maxScroll - 5) {
+        servicesNext.style.display = "none";
+    } else {
+        servicesNext.style.display = "flex";
+    }
+};
 
     const moveServices = (direction) => {
         const cards = getCards();
