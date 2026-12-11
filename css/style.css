@@ -1120,19 +1120,18 @@ p {
  -webkit-mask-image: linear-gradient(
     to right,
     var(--fade-left, black) 0%,
-    black 5%,
-    black 95%,
+    black 2%,
+    black 98%,
     var(--fade-right, black) 100%
 );
 
 mask-image: linear-gradient(
     to right,
     var(--fade-left, black) 0%,
-    black 5%,
-    black 95%,
+    black 2%,
+    black 98%,
     var(--fade-right, black) 100%
 );
-}
 
 .services-slider::-webkit-scrollbar {
     display: none;
