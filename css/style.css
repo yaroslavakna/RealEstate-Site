@@ -1999,3 +1999,76 @@ mask-image: linear-gradient(
     }
 }
 
+
+/* ========================================
+   ATELIER — ORGANIC GREEN RELIEF
+======================================== */
+
+.locations-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.locations-section::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: -30px;
+    left: -300px;
+    width: 850px;
+    height: 1100px;
+
+    background-image: url("../assets/images/green-relief.svg");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: contain;
+
+    opacity: 0.65;
+    pointer-events: none;
+
+    filter:
+        drop-shadow(15px 25px 30px rgba(16, 43, 34, 0.22));
+
+    animation: organic-relief-motion 30s ease-in-out infinite alternate;
+}
+
+.locations-container {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes organic-relief-motion {
+    0% {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate3d(12px, 18px, 0) scale(1.025);
+    }
+
+    100% {
+        transform: translate3d(-8px, -12px, 0) scale(1.01);
+    }
+}
+
+@media (max-width: 1000px) {
+    .locations-section::before {
+        left: -430px;
+        opacity: 0.4;
+    }
+}
+
+@media (max-width: 600px) {
+    .locations-section::before {
+        left: -480px;
+        top: 100px;
+        opacity: 0.3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .locations-section::before {
+        animation: none;
+    }
+}
