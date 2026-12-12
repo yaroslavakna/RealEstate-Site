@@ -102,3 +102,98 @@
         opacity: 0.8;
     }
 }
+
+/* WE OFFER — RESPONSIVE */
+
+@media (max-width: 900px) {
+    .offer-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .offer-intro {
+        max-width: 420px;
+    }
+
+    .offer-card--feature {
+        grid-column: span 7;
+    }
+
+    .offer-card:nth-child(2),
+    .offer-card:nth-child(3),
+    .offer-card:nth-child(4),
+    .offer-card:nth-child(5) {
+        grid-column: span 5;
+    }
+
+    .offer-card--wide {
+        grid-column: span 12;
+    }
+
+    .offer-card {
+        grid-column: span 6;
+    }
+
+    .offer-card--feature .offer-image {
+        height: 240px;
+    }
+}
+
+@media (max-width: 600px) {
+    .offer-section {
+        padding: 55px 20px 70px;
+    }
+
+    .offer-heading {
+        margin-bottom: 30px;
+    }
+
+    .offer-heading h2 {
+        font-size: clamp(36px, 10vw, 52px);
+    }
+
+    .offer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .offer-card,
+    .offer-card--feature,
+    .offer-card--wide,
+    .offer-card:nth-child(2),
+    .offer-card:nth-child(3),
+    .offer-card:nth-child(4),
+    .offer-card:nth-child(5) {
+        grid-column: span 2;
+    }
+
+    .offer-card--feature .offer-image,
+    .offer-card--wide .offer-image {
+        height: 220px;
+    }
+
+    .offer-image {
+        height: 190px;
+    }
+
+    .offer-card-content {
+        padding: 15px;
+    }
+
+    .offer-card-text h3 {
+        font-size: 17px;
+    }
+
+    .offer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px 22px;
+    }
+
+    .offer-bottom-link {
+        padding: 15px 0 0;
+        border-left: none;
+        border-top: 1px solid rgba(30, 70, 56, 0.25);
+    }
+}
