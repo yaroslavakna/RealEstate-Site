@@ -1322,7 +1322,7 @@ mask-image: linear-gradient(
 }
 
 .offer-section {
-    padding: clamp(70px, 8vw, 115px) var(--container-padding) 100px;
+    padding: clamp(70px, 8vw, 115px) var(--container-padding) 50px;
     background: var(--color-background);
     overflow: hidden;
 }
