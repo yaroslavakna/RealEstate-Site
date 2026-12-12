@@ -1909,3 +1909,77 @@ mask-image: linear-gradient(
         right: 16px;
     }
 }
+
+
+/* ========================================
+   LOCATIONS — TOPOGRAPHIC BACKGROUND
+======================================== */
+
+.locations-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.locations-section::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: 80px;
+    right: -170px;
+    width: 720px;
+    height: 900px;
+    pointer-events: none;
+    opacity: 0.75;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 900' fill='none' stroke='%231E4638' stroke-width='1.3' opacity='.19'%3E%3Cpath d='M-100 80 C80 0 170 180 330 100 S570 10 800 120'/%3E%3Cpath d='M-100 105 C80 25 170 205 330 125 S570 35 800 145'/%3E%3Cpath d='M-100 130 C80 50 170 230 330 150 S570 60 800 170'/%3E%3Cpath d='M-100 155 C80 75 170 255 330 175 S570 85 800 195'/%3E%3Cpath d='M-100 180 C80 100 170 280 330 200 S570 110 800 220'/%3E%3Cpath d='M-100 205 C80 125 170 305 330 225 S570 135 800 245'/%3E%3Cpath d='M-100 230 C80 150 170 330 330 250 S570 160 800 270'/%3E%3Cpath d='M-100 255 C80 175 170 355 330 275 S570 185 800 295'/%3E%3Cpath d='M-100 280 C80 200 170 380 330 300 S570 210 800 320'/%3E%3Cpath d='M-100 305 C80 225 170 405 330 325 S570 235 800 345'/%3E%3Cpath d='M-100 330 C80 250 170 430 330 350 S570 260 800 370'/%3E%3Cpath d='M-100 355 C80 275 170 455 330 375 S570 285 800 395'/%3E%3Cpath d='M-100 380 C80 300 170 480 330 400 S570 310 800 420'/%3E%3Cpath d='M-100 405 C80 325 170 505 330 425 S570 335 800 445'/%3E%3Cpath d='M-100 430 C80 350 170 530 330 450 S570 360 800 470'/%3E%3Cpath d='M-100 455 C80 375 170 555 330 475 S570 385 800 495'/%3E%3Cpath d='M-100 480 C80 400 170 580 330 500 S570 410 800 520'/%3E%3Cpath d='M-100 505 C80 425 170 605 330 525 S570 435 800 545'/%3E%3Cpath d='M-100 530 C80 450 170 630 330 550 S570 460 800 570'/%3E%3Cpath d='M-100 555 C80 475 170 655 330 575 S570 485 800 595'/%3E%3Cpath d='M-100 580 C80 500 170 680 330 600 S570 510 800 620'/%3E%3Cpath d='M-100 605 C80 525 170 705 330 625 S570 535 800 645'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.locations-container {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 600px) {
+    .locations-section::before {
+        top: 250px;
+        right: -390px;
+        width: 600px;
+        height: 750px;
+        opacity: 0.45;
+    }
+}
+
+
+/* ========================================
+   TOPOGRAPHIC LINES — ANIMATION
+======================================== */
+
+.locations-section::before {
+    animation: topographic-drift 35s ease-in-out infinite alternate;
+    will-change: transform;
+}
+
+@keyframes topographic-drift {
+    0% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+
+    50% {
+        transform: translate3d(-18px, 15px, 0) rotate(1deg);
+    }
+
+    100% {
+        transform: translate3d(15px, -20px, 0) rotate(-1deg);
+    }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .locations-section::before {
+        animation: none;
+    }
+}
