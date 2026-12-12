@@ -1911,10 +1911,7 @@ mask-image: linear-gradient(
 }
 
 
-
-/* ========================================
-   ATELIER — SCULPTURAL GREEN RELIEF
-======================================== */
+/* LOCATIONS — ABSTRACT LIQUID */
 
 .locations-section {
     position: relative;
@@ -1922,228 +1919,30 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
-.locations-section::before {
-    content: "";
+.locations-liquid {
     position: absolute;
+    top: 300px;
+    right: calc((100vw - 100%) / -2);
+    width: 100vw;
+    height: 1250px;
     z-index: 0;
-    top: 40px;
-    right: -180px;
-    width: 760px;
-    height: 900px;
-    border-radius: 46% 54% 39% 61% / 48% 42% 58% 52%;
     pointer-events: none;
-
-    background:
-        repeating-radial-gradient(
-            ellipse at 48% 46%,
-            transparent 0px,
-            transparent 17px,
-            rgba(16, 43, 34, 0.42) 18px,
-            rgba(179, 197, 184, 0.5) 20px,
-            transparent 23px,
-            transparent 30px
-        ),
-        radial-gradient(
-            ellipse at 35% 28%,
-            rgba(179, 197, 184, 0.95) 0%,
-            rgba(120, 148, 134, 0.8) 22%,
-            rgba(30, 70, 56, 0.94) 52%,
-            rgba(16, 43, 34, 0.98) 78%
-        );
-
-    box-shadow:
-        inset 25px 20px 55px rgba(220, 235, 222, 0.24),
-        inset -35px -40px 70px rgba(5, 25, 17, 0.55),
-        0 35px 80px rgba(16, 43, 34, 0.18);
-
-    filter: drop-shadow(0 25px 35px rgba(16, 43, 34, 0.18));
-
-    opacity: 0.48;
-
-    animation: relief-float 38s ease-in-out infinite alternate;
-    will-change: transform;
+    overflow: visible;
 }
+
+.locations-liquid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    opacity: 0.96;
+}
+
+/* Content above the liquid */
 
 .locations-container {
     position: relative;
     z-index: 1;
 }
 
-@keyframes relief-float {
-    0% {
-        transform: translate3d(0, 0, 0) rotate(-5deg) scale(1);
-    }
-
-    50% {
-        transform: translate3d(-25px, 20px, 0) rotate(0deg) scale(1.04);
-    }
-
-    100% {
-        transform: translate3d(15px, -15px, 0) rotate(5deg) scale(1.02);
-    }
-}
-
-@media (max-width: 600px) {
-    .locations-section::before {
-        top: 250px;
-        right: -400px;
-        width: 600px;
-        height: 750px;
-        opacity: 0.35;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .locations-section::before {
-        animation: none;
-    }
-}
-
-
-/* ========================================
-   ATELIER — ORGANIC GREEN RELIEF
-======================================== */
-
-.locations-section {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-}
-
-.locations-section::before {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    top: -30px;
-    left: -300px;
-    width: 850px;
-    height: 1100px;
-
-    background-image: url("../assets/images/green-relief.svg");
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: contain;
-
-    opacity: 0.65;
-    pointer-events: none;
-
-    filter:
-        drop-shadow(15px 25px 30px rgba(16, 43, 34, 0.22));
-
-    animation: organic-relief-motion 30s ease-in-out infinite alternate;
-}
-
-.locations-container {
-    position: relative;
-    z-index: 1;
-}
-
-@keyframes organic-relief-motion {
-    0% {
-        transform: translate3d(0, 0, 0) scale(1);
-    }
-
-    50% {
-        transform: translate3d(12px, 18px, 0) scale(1.025);
-    }
-
-    100% {
-        transform: translate3d(-8px, -12px, 0) scale(1.01);
-    }
-}
-
-@media (max-width: 1000px) {
-    .locations-section::before {
-        left: -430px;
-        opacity: 0.4;
-    }
-}
-
-@media (max-width: 600px) {
-    .locations-section::before {
-        left: -480px;
-        top: 100px;
-        opacity: 0.3;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .locations-section::before {
-        animation: none;
-    }
-}
-
-
-/* LOCATIONS DECORATIVE RELIEF */
-
-.locations-section {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-}
-
-.locations-section::before {
-    content: "";
-    position: absolute;
-    z-index: 0;
-
-    top: -100px;
-    left: -420px;
-
-    width: 1450px;
-    height: 1600px;
-
-    background-image: url("../assets/images/green-relief.svg");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: contain;
-
-    opacity: 0.58;
-    pointer-events: none;
-
-    animation: locations-relief-flow 35s ease-in-out infinite alternate;
-}
-
-.locations-container {
-    position: relative;
-    z-index: 1;
-}
-
-@keyframes locations-relief-flow {
-    from {
-        transform: translate3d(0, 0, 0);
-    }
-
-    to {
-        transform: translate3d(25px, 18px, 0);
-    }
-}
-
-/* TABLET */
-
-@media (max-width: 1000px) {
-    .locations-section::before {
-        left: -650px;
-        right: auto;
-        opacity: 0.35;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-    .locations-section::before {
-        left: -850px;
-        right: auto;
-        opacity: 0.25;
-    }
-}
-
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    .locations-section::before {
-        animation: none;
-    }
-}
 
