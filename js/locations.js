@@ -1,6 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
     const sliders = document.querySelectorAll(".location-slider");
+    const sliderInstances = [];
 
     sliders.forEach((slider) => {
         const slides = slider.querySelector(".location-slides");
@@ -12,9 +13,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!slides || images.length === 0) return;
 
         let currentIndex = 0;
-        let autoPlay;
+        let autoPlay = null;
         let touchStartX = 0;
-        let touchEndX = 0;
         let isVisible = false;
         let isHovered = false;
 
@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         function stopAutoPlay() {
             clearInterval(autoPlay);
+            autoPlay = null;
         }
 
         function startAutoPlay() {
@@ -48,9 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (!isVisible || isHovered || document.hidden) return;
 
-            autoPlay = setInterval(() => {
-                nextSlide();
-            }, 5000);
+            autoPlay = setInterval(nextSlide, 5000);
         }
 
         if (nextButton) {
@@ -82,8 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }, { passive: true });
 
         slider.addEventListener("touchend", (event) => {
-            touchEndX = event.changedTouches[0].screenX;
-
+            const touchEndX = event.changedTouches[0].screenX;
             const difference = touchStartX - touchEndX;
 
             if (Math.abs(difference) < 45) return;
@@ -112,14 +110,20 @@ document.addEventListener("DOMContentLoaded", () => {
         }, { threshold: 0.2 });
 
         observer.observe(slider);
+
+        sliderInstances.push({
+            startAutoPlay,
+            stopAutoPlay
+        });
     });
 
     document.addEventListener("visibilitychange", () => {
-        sliders.forEach((slider) => {
+        sliderInstances.forEach((instance) => {
             if (document.hidden) {
-                clearInterval(slider.autoPlay);
+                instance.stopAutoPlay();
+            } else {
+                instance.startAutoPlay();
             }
         });
     });
 });
-
