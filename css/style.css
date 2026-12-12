@@ -1514,7 +1514,7 @@ mask-image: linear-gradient(
 .offer-bottom::after {
     content: "";
     position: absolute;
-    right: -300px;
+    right: -200px;
     top: -120px;
     width: 300px;
     height: 300px;
