@@ -1,89 +1,39 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" fill="none">
-  <defs>
-    <linearGradient id="surface" x1="100" y1="0" x2="900" y2="1200" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#AFC5B4"/>
-      <stop offset=".25" stop-color="#496F5C"/>
-      <stop offset=".55" stop-color="#1E4638"/>
-      <stop offset=".8" stop-color="#102B22"/>
-      <stop offset="1" stop-color="#071B13"/>
-    </linearGradient>
 
-    <linearGradient id="edge" x1="100" y1="100" x2="800" y2="1100" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D8E5D9"/>
-      <stop offset=".3" stop-color="#8FAE98"/>
-      <stop offset=".65" stop-color="#315B47"/>
-      <stop offset="1" stop-color="#0B241B"/>
-    </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1500" fill="none">
+<defs>
+  <linearGradient id="green" x1="1500" y1="0" x2="150" y2="1500" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#789486"/>
+    <stop offset=".3" stop-color="#315B47"/>
+    <stop offset=".65" stop-color="#1E4638"/>
+    <stop offset="1" stop-color="#102B22"/>
+  </linearGradient>
+  <linearGradient id="light" x1="1300" y1="100" x2="300" y2="1300" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#C4D4C5"/>
+    <stop offset=".5" stop-color="#789486"/>
+    <stop offset="1" stop-color="#1E4638"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="22"/>
+  </filter>
+</defs>
 
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
+<path d="M1050 -150 C1550 -100 1700 250 1450 520 C1260 730 1510 920 1300 1130 C1100 1330 650 1250 300 1650 L1750 1650 L1750 -150Z" fill="#102B22" opacity=".35" filter="url(#shadow)"/>
 
-    <filter id="displace">
-      <feTurbulence type="fractalNoise" baseFrequency=".009" numOctaves="2" seed="12" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="13"/>
-    </filter>
+<path d="M1050 -150 C1550 -100 1700 250 1450 520 C1260 730 1510 920 1300 1130 C1100 1330 650 1250 300 1650" stroke="url(#green)" stroke-width="180" stroke-linecap="round"/>
 
-    <clipPath id="shape">
-      <path d="M-150 0
-      C80 -80 190 40 330 100
-      C480 165 440 290 330 390
-      C210 500 260 610 420 640
-      C600 675 710 520 900 620
-      C1080 720 990 900 830 1000
-      C650 1110 490 1030 350 1210
-      L-150 1300Z"/>
-    </clipPath>
-  </defs>
-
-  <g clip-path="url(#shape)">
-    <rect width="1000" height="1200" fill="url(#surface)"/>
-
-    <path d="M-150 0
-      C80 -80 190 40 330 100
-      C480 165 440 290 330 390
-      C210 500 260 610 420 640
-      C600 675 710 520 900 620
-      C1080 720 990 900 830 1000
-      C650 1110 490 1030 350 1210"
-      stroke="#071B13" stroke-width="55" opacity=".6" filter="url(#shadow)"/>
-
-    <g filter="url(#displace)" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-180 -70 C60 -160 220 -20 365 50 C520 125 490 260 370 370 C245 485 300 560 465 595 C650 635 750 480 950 590 C1130 700 1040 930 870 1040 C680 1160 510 1080 330 1280" stroke="#D0DED2" stroke-width="8" opacity=".8"/>
-
-      <path d="M-190 -35 C50 -125 210 15 350 85 C505 160 470 280 350 390 C230 500 290 585 450 625 C635 665 740 510 930 625 C1110 735 1015 950 850 1065 C665 1180 490 1115 315 1310" stroke="#789486" stroke-width="11"/>
-
-      <path d="M-200 0 C40 -90 200 50 335 120 C490 195 450 305 330 410 C215 520 280 610 435 655 C620 700 725 545 910 660 C1090 770 990 970 830 1090 C650 1200 470 1150 300 1340" stroke="#102B22" stroke-width="15"/>
-
-      <path d="M-210 35 C30 -55 190 85 320 155 C475 230 430 330 310 435 C200 540 270 635 420 685 C605 735 710 580 890 695 C1070 805 965 990 810 1115 C635 1220 450 1185 285 1370" stroke="#B3C5B8" stroke-width="7"/>
-
-      <path d="M-220 70 C20 -20 180 120 305 190 C460 265 410 355 290 460 C185 560 260 660 405 715 C590 770 695 615 870 730 C1050 840 940 1010 790 1140 C620 1240 430 1220 270 1400" stroke="#496F5C" stroke-width="13"/>
-
-      <path d="M-230 105 C10 15 170 155 290 225 C445 300 390 380 270 485 C170 580 250 685 390 745 C575 805 680 650 850 765 C1030 875 915 1030 770 1165 C605 1260 410 1255 255 1430" stroke="#091C15" stroke-width="17"/>
-
-      <path d="M-240 140 C0 50 160 190 275 260 C430 335 370 405 250 510 C155 600 240 710 375 775 C560 840 665 685 830 800 C1010 910 890 1050 750 1190 C590 1280 390 1290 240 1460" stroke="url(#edge)" stroke-width="9"/>
-
-      <path d="M-250 175 C-10 85 150 225 260 295 C415 370 350 430 230 535 C140 620 230 735 360 805 C545 875 650 720 810 835 C990 945 865 1070 730 1215 C575 1300 370 1325 225 1490" stroke="#102B22" stroke-width="18"/>
-
-      <path d="M-260 210 C-20 120 140 260 245 330 C400 405 330 455 210 560 C125 640 220 760 345 835 C530 910 635 755 790 870 C970 980 840 1090 710 1240 C560 1320 350 1360 210 1520" stroke="#AFC5B4" stroke-width="7"/>
-
-      <path d="M-270 245 C-30 155 130 295 230 365 C385 440 310 480 190 585 C110 660 210 785 330 865 C515 945 620 790 770 905 C950 1015 815 1110 690 1265 C545 1340 330 1395 195 1550" stroke="#315B47" stroke-width="13"/>
-
-      <path d="M-280 280 C-40 190 120 330 215 400 C370 475 290 505 170 610 C95 680 200 810 315 895 C500 980 605 825 750 940 C930 1050 790 1130 670 1290 C530 1360 310 1430 180 1580" stroke="#071B13" stroke-width="20"/>
-
-      <path d="M-290 315 C-50 225 110 365 200 435 C355 510 270 530 150 635 C80 700 190 835 300 925 C485 1015 590 860 730 975 C910 1085 765 1150 650 1315 C515 1380 290 1465 165 1610" stroke="#789486" stroke-width="9"/>
-
-      <path d="M-300 350 C-60 260 100 400 185 470 C340 545 250 555 130 660 C65 720 180 860 285 955 C470 1050 575 895 710 1010 C890 1120 740 1170 630 1340 C500 1400 270 1500 150 1640" stroke="#102B22" stroke-width="17"/>
-
-      <path d="M-310 385 C-70 295 90 435 170 505 C325 580 230 580 110 685 C50 740 170 885 270 985 C455 1085 560 930 690 1045 C870 1155 715 1190 610 1365 C485 1420 250 1535 135 1670" stroke="#B3C5B8" stroke-width="7"/>
-
-      <path d="M-320 420 C-80 330 80 470 155 540 C310 615 210 605 90 710 C35 760 160 910 255 1015 C440 1120 545 965 670 1080 C850 1190 690 1210 590 1390 C470 1440 230 1570 120 1700" stroke="#091C15" stroke-width="19"/>
-
-      <path d="M-330 455 C-90 365 70 505 140 575 C295 650 190 630 70 735 C20 780 150 935 240 1045 C425 1155 530 1000 650 1115 C830 1225 665 1230 570 1415 C455 1460 210 1605 105 1730" stroke="#789486" stroke-width="10"/>
-    </g>
-
-    <path d="M-100 0 C80 -50 200 60 320 120" stroke="#E0EADF" stroke-width="35" opacity=".2" filter="url(#shadow)"/>
-  </g>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <path d="M900 -150 C1450 -100 1600 220 1370 500 C1170 740 1430 900 1210 1090 C1000 1270 600 1200 200 1650" stroke="#102B22" stroke-width="70"/>
+  <path d="M940 -150 C1490 -100 1640 220 1410 500 C1210 740 1470 900 1250 1090 C1040 1270 640 1200 240 1650" stroke="url(#light)" stroke-width="14"/>
+  <path d="M980 -150 C1530 -100 1680 220 1450 500 C1250 740 1510 900 1290 1090 C1080 1270 680 1200 280 1650" stroke="#0B241B" stroke-width="24"/>
+  <path d="M1020 -150 C1570 -100 1720 220 1490 500 C1290 740 1550 900 1330 1090 C1120 1270 720 1200 320 1650" stroke="#789486" stroke-width="10"/>
+  <path d="M1060 -150 C1610 -100 1760 220 1530 500 C1330 740 1590 900 1370 1090 C1160 1270 760 1200 360 1650" stroke="#B3C5B8" stroke-width="7"/>
+  <path d="M1100 -150 C1650 -100 1800 220 1570 500 C1370 740 1630 900 1410 1090 C1200 1270 800 1200 400 1650" stroke="#102B22" stroke-width="20"/>
+  <path d="M1140 -150 C1690 -100 1840 220 1610 500 C1410 740 1670 900 1450 1090 C1240 1270 840 1200 440 1650" stroke="#789486" stroke-width="9"/>
+  <path d="M1180 -150 C1730 -100 1880 220 1650 500 C1450 740 1710 900 1490 1090 C1280 1270 880 1200 480 1650" stroke="#D0DED2" stroke-width="6"/>
+  <path d="M1220 -150 C1770 -100 1920 220 1690 500 C1490 740 1750 900 1530 1090 C1320 1270 920 1200 520 1650" stroke="#102B22" stroke-width="17"/>
+  <path d="M1260 -150 C1810 -100 1960 220 1730 500 C1530 740 1790 900 1570 1090 C1360 1270 960 1200 560 1650" stroke="#789486" stroke-width="8"/>
+  <path d="M1300 -150 C1850 -100 2000 220 1770 500 C1570 740 1830 900 1610 1090 C1400 1270 1000 1200 600 1650" stroke="#B3C5B8" stroke-width="6"/>
+  <path d="M1340 -150 C1890 -100 2040 220 1810 500 C1610 740 1870 900 1650 1090 C1440 1270 1040 1200 640 1650" stroke="#102B22" stroke-width="16"/>
+</g>
 </svg>
-
