@@ -1593,7 +1593,7 @@ mask-image: linear-gradient(
 
 .locations-section {
     position: relative;
-    padding: 120px 0 130px;
+    padding: 90px 0 130px;
     background: var(--color-background);
     overflow: hidden;
 }
