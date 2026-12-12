@@ -2072,3 +2072,78 @@ mask-image: linear-gradient(
         animation: none;
     }
 }
+
+
+/* LOCATIONS DECORATIVE RELIEF */
+
+.locations-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.locations-section::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+
+    top: -100px;
+    left: -420px;
+
+    width: 1450px;
+    height: 1600px;
+
+    background-image: url("../assets/images/green-relief.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    opacity: 0.58;
+    pointer-events: none;
+
+    animation: locations-relief-flow 35s ease-in-out infinite alternate;
+}
+
+.locations-container {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes locations-relief-flow {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(25px, 18px, 0);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .locations-section::before {
+        left: -650px;
+        right: auto;
+        opacity: 0.35;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .locations-section::before {
+        left: -850px;
+        right: auto;
+        opacity: 0.25;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .locations-section::before {
+        animation: none;
+    }
+}
+
