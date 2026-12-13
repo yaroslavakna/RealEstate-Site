@@ -2036,7 +2036,7 @@ mask-image: linear-gradient(
 .locations-container::before {
     content: "";
     position: absolute;
-    top: 2200px;
+    top: 2100px;
     left: 65px;
     width: 600px;
     height: 1100px;
