@@ -1912,6 +1912,7 @@ mask-image: linear-gradient(
 
 
 
+
 /* ========================================
    LOCATIONS — ABSTRACT LIQUID
 ======================================== */
@@ -1922,115 +1923,122 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
-/* First form — entering from the left */
-
-.locations-section::before {
+.locations-section::before,
+.locations-section::after {
     content: "";
     position: absolute;
-
-    top: 390px;
-    left: calc((100vw - 100%) / -2 - 260px);
-
-    width: 1050px;
-    height: 620px;
-
     z-index: 0;
     pointer-events: none;
+}
 
-    border-radius: 12% 48% 38% 62% / 38% 25% 75% 62%;
+/* FIRST FORM — LEFT SIDE */
+
+.locations-section::before {
+    top: 390px;
+    left: -420px;
+    width: 1250px;
+    height: 760px;
+
+    border-radius: 62% 38% 46% 54% / 35% 48% 52% 65%;
 
     background:
         radial-gradient(
-            ellipse at 42% 30%,
-            #8AA48D 0%,
-            #66866E 17%,
-            #426B50 38%,
-            #28543E 65%,
-            #173B2C 100%
+            ellipse at 42% 28%,
+            #91A995 0%,
+            #789681 12%,
+            #527761 27%,
+            #315D46 49%,
+            #1E4638 72%,
+            #153729 100%
         );
 
     box-shadow:
-        inset 35px 20px 65px rgba(205, 222, 202, 0.3),
-        inset -45px -35px 80px rgba(5, 28, 19, 0.52),
-        15px 35px 70px rgba(16, 43, 34, 0.2);
+        inset 35px 25px 65px rgba(210, 228, 207, 0.3),
+        inset -45px -45px 85px rgba(5, 25, 17, 0.52),
+        20px 35px 65px rgba(16, 43, 34, 0.2);
 
     transform: rotate(-13deg);
 }
 
-/* Second form — entering from the right */
+/* SECOND FORM — RIGHT SIDE */
 
 .locations-section::after {
-    content: "";
-    position: absolute;
-
     top: 1150px;
-    right: calc((100vw - 100%) / -2 - 280px);
+    right: -450px;
+    width: 1320px;
+    height: 820px;
 
-    width: 1120px;
-    height: 680px;
-
-    z-index: 0;
-    pointer-events: none;
-
-    border-radius: 54% 18% 61% 39% / 28% 62% 38% 72%;
+    border-radius: 42% 58% 62% 38% / 48% 35% 65% 52%;
 
     background:
         radial-gradient(
-            ellipse at 42% 30%,
-            #829D87 0%,
-            #5B7D63 19%,
-            #3C654A 42%,
-            #234B38 70%,
-            #143729 100%
+            ellipse at 38% 27%,
+            #91A995 0%,
+            #789681 12%,
+            #527761 27%,
+            #315D46 49%,
+            #1E4638 72%,
+            #153729 100%
         );
 
     box-shadow:
-        inset 32px 25px 65px rgba(205, 222, 202, 0.28),
-        inset -45px -40px 80px rgba(5, 28, 19, 0.5),
-        -15px 35px 70px rgba(16, 43, 34, 0.2);
+        inset 35px 25px 65px rgba(210, 228, 207, 0.28),
+        inset -45px -45px 85px rgba(5, 25, 17, 0.52),
+        -20px 35px 65px rgba(16, 43, 34, 0.2);
 
     transform: rotate(14deg);
 }
 
-/* Content above the liquid */
+/* CONTENT ABOVE THE LIQUID */
 
 .locations-container {
     position: relative;
     z-index: 1;
 }
 
-/* Tablet */
+/* TABLET */
 
 @media (max-width: 1000px) {
     .locations-section::before {
-        left: -500px;
-        width: 900px;
-        height: 580px;
+        top: 350px;
+        left: -520px;
+        width: 1050px;
+        height: 700px;
     }
 
     .locations-section::after {
-        right: -520px;
-        width: 950px;
-        height: 600px;
+        top: 1100px;
+        right: -550px;
+        width: 1100px;
+        height: 750px;
     }
 }
 
-/* Mobile */
+/* MOBILE */
 
 @media (max-width: 600px) {
     .locations-section::before {
-        top: 340px;
-        left: -620px;
-        width: 850px;
-        height: 500px;
-        opacity: 0.75;
+        top: 330px;
+        left: -570px;
+        width: 900px;
+        height: 620px;
+        transform: rotate(-10deg);
     }
 
     .locations-section::after {
-        top: 1050px;
-        right: -650px;
-        width: 850px;
-        height: 520px;
-        opacity: 0.75;
+        top: 1000px;
+        right: -600px;
+        width: 950px;
+        height: 650px;
+        transform: rotate(11deg);
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .locations-section::before,
+    .locations-section::after {
+        animation: none;
     }
 }
