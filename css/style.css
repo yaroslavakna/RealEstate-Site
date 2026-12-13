@@ -3043,7 +3043,7 @@ mask-image: linear-gradient(
     width: 1020px;
     height: 1020px;
     left: -480px;
-    bottom: -520px;
+    bottom: 194px;
 }
 
 /* Right composition */
@@ -3051,5 +3051,5 @@ mask-image: linear-gradient(
     width: 780px;
     height: 780px;
     right: -350px;
-    bottom: -380px;
+    bottom: 166px;
 }
