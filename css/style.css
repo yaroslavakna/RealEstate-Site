@@ -2031,4 +2031,33 @@ mask-image: linear-gradient(
     }
 }
 
+/* THIRD LIQUID FORM — LOWER LEFT */
 
+.locations-container::before {
+    content: "";
+    position: absolute;
+    top: 1850px;
+    left: 65px;
+    width: 600px;
+    height: 1100px;
+    z-index: -1;
+    pointer-events: none;
+
+    border-radius: 45% 55% 42% 58% / 28% 35% 65% 72%;
+
+    background:
+        radial-gradient(
+            ellipse at 55% 45%,
+            #789688 0%,
+            #527866 38%,
+            #315C49 72%,
+            #1E4638 100%
+        );
+
+    box-shadow:
+        inset 25px 20px 65px rgba(190, 211, 195, 0.2),
+        inset -30px -25px 70px rgba(12, 39, 29, 0.28),
+        0 25px 70px rgba(20, 45, 34, 0.12);
+
+    transform: rotate(-10deg);
+}
