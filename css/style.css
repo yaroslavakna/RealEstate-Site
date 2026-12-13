@@ -2402,3 +2402,20 @@ mask-image: linear-gradient(
         font-size: 9px;
     }
 }
+
+/* FIX — LOCATIONS TO WHY INVEST SPACING */
+
+.locations-section {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.locations-grid {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.why-invest-section {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
