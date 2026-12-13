@@ -2097,13 +2097,17 @@ mask-image: linear-gradient(
 
 .why-invest-section {
     position: relative;
+    width: min(1320px, calc(100% - 80px));
+    margin-left: auto;
+    margin-right: auto;
+
     padding: 65px 0 110px;
     background: var(--color-background, #ECECE6);
-    overflow: hidden;
+    overflow: visible;
 }
 
 .why-invest-container {
-    width: min(1320px, calc(100% - 80px));
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -2447,8 +2451,8 @@ mask-image: linear-gradient(
     }
 
     .why-invest-container {
-        width: calc(100% - 48px);
-    }
+    width: 100%;
+}
 
     .why-invest-skyline {
         height: 85px;
@@ -2480,9 +2484,9 @@ mask-image: linear-gradient(
         padding: 50px 0 70px;
     }
 
-    .why-invest-container {
-        width: calc(100% - 30px);
-    }
+ .why-invest-container {
+    width: 100%;
+}
 
     .why-invest-skyline {
         height: 60px;
