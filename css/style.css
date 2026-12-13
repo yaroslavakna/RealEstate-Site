@@ -1667,7 +1667,7 @@ mask-image: linear-gradient(
 /* Dnipro — extend downwards */
 
 .locations-grid > .location-card:nth-child(15) {
-    grid-row: span 5;
+    grid-row: span 4;
 }
 
 /* INDIVIDUAL IMAGE SLIDER */
