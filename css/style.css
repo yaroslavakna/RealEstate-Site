@@ -3831,9 +3831,10 @@ body {
 .offer-blob-scene {
     position: absolute;
     z-index: 0;
-    top: 100px;
-    right: -100px;
-    width: min(600px, 52vw);
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(600px, 55vw);
     aspect-ratio: 2 / 3;
     pointer-events: none;
     opacity: 0.9;
