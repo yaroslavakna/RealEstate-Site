@@ -1913,6 +1913,7 @@ mask-image: linear-gradient(
 
 
 
+
 /* ========================================
    LOCATIONS — ABSTRACT LIQUID
 ======================================== */
@@ -1931,12 +1932,14 @@ mask-image: linear-gradient(
     pointer-events: none;
 }
 
-/* FIRST FORM — LEFT SIDE */
+/* LEFT FORM */
 
 .locations-section::before {
     top: 390px;
-    left: -420px;
-    width: 1250px;
+
+    left: calc((100vw - 100%) / -2 - 180px);
+
+    width: min(1050px, 85vw);
     height: 760px;
 
     border-radius: 62% 38% 46% 54% / 35% 48% 52% 65%;
@@ -1957,15 +1960,17 @@ mask-image: linear-gradient(
         inset -45px -45px 85px rgba(5, 25, 17, 0.52),
         20px 35px 65px rgba(16, 43, 34, 0.2);
 
-    transform: rotate(-13deg);
+    transform: translateX(-18%) rotate(-13deg);
 }
 
-/* SECOND FORM — RIGHT SIDE */
+/* RIGHT FORM */
 
 .locations-section::after {
     top: 1150px;
-    right: -450px;
-    width: 1320px;
+
+    right: calc((100vw - 100%) / -2 - 180px);
+
+    width: min(1120px, 88vw);
     height: 820px;
 
     border-radius: 42% 58% 62% 38% / 48% 35% 65% 52%;
@@ -1986,10 +1991,10 @@ mask-image: linear-gradient(
         inset -45px -45px 85px rgba(5, 25, 17, 0.52),
         -20px 35px 65px rgba(16, 43, 34, 0.2);
 
-    transform: rotate(14deg);
+    transform: translateX(18%) rotate(14deg);
 }
 
-/* CONTENT ABOVE THE LIQUID */
+/* CONTENT */
 
 .locations-container {
     position: relative;
@@ -2001,16 +2006,16 @@ mask-image: linear-gradient(
 @media (max-width: 1000px) {
     .locations-section::before {
         top: 350px;
-        left: -520px;
-        width: 1050px;
-        height: 700px;
+        width: 90vw;
+        height: 680px;
+        transform: translateX(-25%) rotate(-12deg);
     }
 
     .locations-section::after {
         top: 1100px;
-        right: -550px;
-        width: 1100px;
-        height: 750px;
+        width: 92vw;
+        height: 720px;
+        transform: translateX(25%) rotate(12deg);
     }
 }
 
@@ -2019,26 +2024,16 @@ mask-image: linear-gradient(
 @media (max-width: 600px) {
     .locations-section::before {
         top: 330px;
-        left: -570px;
-        width: 900px;
-        height: 620px;
-        transform: rotate(-10deg);
+        width: 100vw;
+        height: 600px;
+        transform: translateX(-38%) rotate(-10deg);
     }
 
     .locations-section::after {
         top: 1000px;
-        right: -600px;
-        width: 950px;
-        height: 650px;
-        transform: rotate(11deg);
+        width: 100vw;
+        height: 620px;
+        transform: translateX(38%) rotate(11deg);
     }
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    .locations-section::before,
-    .locations-section::after {
-        animation: none;
-    }
-}
