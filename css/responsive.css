@@ -144,7 +144,15 @@
     .offer-section {
         padding: 55px 20px 70px;
     }
+    
+.locations-divider {
+    width: calc(100% - 36px);
+    margin-bottom: 35px;
+}
 
+.locations-section {
+    padding-top: 35px;
+}
     .offer-heading {
         margin-bottom: 30px;
     }
