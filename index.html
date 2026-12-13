@@ -135,6 +135,64 @@
 
 <!-- WE OFFER -->
 <section class="offer-section" id="offers">
+        <!-- DECORATIVE BACKGROUND -->
+    <div class="offer-blob-scene" aria-hidden="true">
+        <svg viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="offerBlobVolume" cx="38%" cy="28%" r="72%" fx="32%" fy="22%">
+                    <stop offset="0%" stop-color="#2e6854"/>
+                    <stop offset="38%" stop-color="#1e4638"/>
+                    <stop offset="82%" stop-color="#16352a"/>
+                    <stop offset="100%" stop-color="#102820"/>
+                </radialGradient>
+
+                <radialGradient id="offerBlobHighlight" cx="35%" cy="25%" r="45%">
+                    <stop offset="0%" stop-color="#b7e3d3" stop-opacity=".85"/>
+                    <stop offset="45%" stop-color="#4d8a74" stop-opacity=".35"/>
+                    <stop offset="100%" stop-color="#1e4638" stop-opacity="0"/>
+                </radialGradient>
+
+                <linearGradient id="offerBlobFade" x1="0%" y1="68%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="white"/>
+                    <stop offset="72%" stop-color="white" stop-opacity=".65"/>
+                    <stop offset="100%" stop-color="white" stop-opacity="0"/>
+                </linearGradient>
+
+                <mask id="offerBlobBottomMask">
+                    <rect width="600" height="900" fill="url(#offerBlobFade)"/>
+                </mask>
+            </defs>
+
+            <g fill="url(#offerBlobVolume)">
+                <path d="M -20 190 C 75 185 130 235 175 185 C 215 140 210 65 265 48 C 315 32 355 75 338 130 C 320 185 245 215 205 275 C 160 345 155 455 70 495 C 15 520 -15 495 -20 460 Z"/>
+
+                <path d="M 250 220 C 278 215 286 250 262 288 C 242 320 205 335 196 365 C 188 392 208 418 186 426 C 164 434 154 405 168 372 C 184 334 222 312 232 272 C 238 245 234 223 250 220 Z"/>
+
+                <path d="M 322 250 C 340 250 352 240 372 238 C 396 236 412 252 405 268 C 398 284 372 284 352 270 C 336 259 314 250 322 250 Z"/>
+
+                <path d="M -25 745 C 55 685 130 615 185 525 C 225 460 255 395 315 392 C 365 390 385 435 362 482 C 336 535 265 552 225 625 C 185 698 185 795 115 845 C 55 888 -10 865 -25 820 Z"/>
+
+                <path d="M 295 625 C 282 608 305 582 342 572 C 388 560 418 518 455 445 C 482 392 535 385 558 422 C 580 458 552 512 502 542 C 442 578 392 595 345 625 C 318 642 305 638 295 625 Z"/>
+            </g>
+
+            <g fill="url(#offerBlobHighlight)" style="mix-blend-mode:screen">
+                <ellipse cx="275" cy="92" rx="34" ry="18" transform="rotate(-28 275 92)"/>
+                <ellipse cx="318" cy="438" rx="36" ry="16" transform="rotate(-22 318 438)"/>
+                <ellipse cx="508" cy="435" rx="30" ry="14" transform="rotate(-25 508 435)"/>
+            </g>
+
+            <g mask="url(#offerBlobBottomMask)" fill="url(#offerBlobVolume)">
+                <path d="M 185 885 C 205 835 245 795 255 745 C 260 718 242 695 256 684 C 270 673 286 695 282 732 C 276 785 315 825 345 885 Z"/>
+            </g>
+
+            <g fill="url(#offerBlobVolume)">
+                <circle cx="252" cy="645" r="10"/>
+                <circle cx="445" cy="685" r="28"/>
+                <circle cx="342" cy="148" r="3"/>
+                <circle cx="132" cy="522" r="3.5"/>
+            </g>
+        </svg>
+    </div>
     <div class="offer-container">
 
         <div class="offer-heading">
