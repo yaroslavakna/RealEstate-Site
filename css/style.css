@@ -1586,11 +1586,7 @@ mask-image: linear-gradient(
     font-size: 18px;
 }
 
-/* Vinnytsia */
-.locations-grid > .location-card:nth-child(16) {
-    grid-column: 9 / span 4;
-    grid-row: span 3;
-}
+
 
 /* ========================================
    EXPLORE UKRAINE — LOCATIONS GALLERY
@@ -1670,19 +1666,19 @@ mask-image: linear-gradient(
 
 /* LOCATION GALLERY — CARD REPOSITIONING */
 
-/* Carpathians */
+/* Carpathians — left */
 .locations-grid > .location-card:nth-child(6) {
     grid-column: 1 / span 8;
     grid-row: span 6;
 }
 
-/* Uzhhorod */
+/* Uzhhorod — right */
 .locations-grid > .location-card:nth-child(7) {
-    grid-column: 1 / span 4;
+    grid-column: 9 / span 4;
     grid-row: span 3;
 }
 
-/* Taryan Towers */
+/* Taryan Towers — left */
 .locations-grid > .location-card:nth-child(8) {
     grid-column: 1 / span 4;
     grid-row: span 3;
