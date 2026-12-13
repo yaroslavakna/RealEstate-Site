@@ -3011,12 +3011,6 @@ mask-image: linear-gradient(
 }
 /* FAQ — HALFTONE BACKGROUND */
 
-.faq-section {
-    position: relative;
-    isolation: isolate;
-    overflow: visible;
-}
-
 .faq-halftone {
     position: absolute;
     pointer-events: none;
@@ -3044,16 +3038,18 @@ mask-image: linear-gradient(
     );
 }
 
+/* Left composition */
 .faq-halftone-left {
-    width: 340px;
-    height: 340px;
-    left: -100px;
-    bottom: -170px;
+    width: 1020px;
+    height: 1020px;
+    left: -480px;
+    bottom: -520px;
 }
 
+/* Right composition */
 .faq-halftone-right {
-    width: 260px;
-    height: 260px;
-    right: -65px;
-    bottom: -120px;
+    width: 780px;
+    height: 780px;
+    right: -350px;
+    bottom: -380px;
 }
