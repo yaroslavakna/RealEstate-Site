@@ -3818,4 +3818,310 @@ body {
     margin-bottom: 0;
 }
 
+/* Подключение шрифтов в стиле editorial real estate (если ещё не подключены на странице) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
 
+:root {
+  --re-bg: #f6f4ef;
+  --re-surface: #fbfaf7;
+  --re-surface-alt: #efece4;
+  --re-primary: #1e4638;
+  --re-primary-dark: #143026;
+  --re-accent: #9c7a49;
+  --re-text: #1b221f;
+  --re-text-muted: #5a645f;
+  --re-border: rgba(30, 70, 56, 0.16);
+  --re-border-strong: rgba(30, 70, 56, 0.35);
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Базовый контейнер страницы — без общей рамки и скруглений */
+.services-page {
+  background-color: var(--re-bg);
+  color: var(--re-text);
+  font-family: var(--font-sans);
+  padding: clamp(4.5rem, 8vw, 7.5rem) clamp(1.25rem, 4vw, 3rem);
+  line-height: 1.65;
+}
+
+.services-page *,
+.services-page *::before,
+.services-page *::after {
+  box-sizing: border-box;
+  border-radius: 0 !important; /* Строгие прямые углы во всей секции */
+}
+
+.services-page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* =========================
+   ВСТУПИТЕЛЬНЫЙ ЗАГОЛОВОК
+   ========================= */
+.services-page-heading {
+  max-width: 820px;
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+  border-bottom: 1px solid var(--re-border-strong);
+}
+
+.services-eyebrow,
+.service-category-label {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--re-accent);
+  margin-bottom: 0.9rem;
+}
+
+.services-page-heading h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4.1rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--re-primary);
+  margin: 0 0 1.35rem;
+}
+
+.services-page-heading h1 em,
+.service-category-heading h2 em,
+.tailored-solutions h2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--re-accent);
+}
+
+.services-page-heading p {
+  font-size: 1.02rem;
+  color: var(--re-text-muted);
+  max-width: 64ch;
+  margin: 0;
+}
+
+/* =========================
+   КАТЕГОРИИ (01 – 04)
+   ========================= */
+.service-category {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  margin-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  border-bottom: 1px solid var(--re-border);
+}
+
+/* Шапка категории на всю ширину сетки */
+.service-category-heading {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+  padding-bottom: 1.75rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--re-border);
+}
+
+.service-category-number {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4vw, 3.4rem);
+  font-weight: 500;
+  line-height: 0.95;
+  color: var(--re-primary);
+  padding-right: 1.25rem;
+  border-right: 1px solid var(--re-border-strong);
+}
+
+.service-category-heading h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+  font-weight: 500;
+  line-height: 1.12;
+  color: var(--re-primary);
+  margin: 0 0 0.75rem;
+}
+
+.service-category-heading p {
+  font-size: 0.96rem;
+  color: var(--re-text-muted);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* =========================
+   ОТДЕЛЬНЫЕ УСЛУГИ (01 – 15)
+   ========================= */
+.service-detail {
+  background-color: var(--re-surface);
+  border: 1px solid var(--re-border);
+  border-top: 2px solid var(--re-primary);
+  padding: clamp(1.65rem, 3vw, 2.35rem);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.service-detail:hover {
+  background-color: #ffffff;
+  border-color: var(--re-border-strong);
+  border-top-color: var(--re-accent);
+}
+
+.service-detail h3 {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--re-primary);
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--re-border);
+}
+
+.service-detail > p:not(.service-note) {
+  font-size: 0.94rem;
+  color: var(--re-text-muted);
+  margin: 0 0 1.25rem;
+}
+
+/* Список пунктов услуги */
+.service-detail ul,
+.tailored-solutions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.62rem;
+}
+
+.service-detail li,
+.tailored-solutions li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--re-text);
+  line-height: 1.55;
+}
+
+/* Геометрический маркер в виде тонкой горизонтальной черты */
+.service-detail li::before,
+.tailored-solutions li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 0.65rem;
+  height: 1px;
+  background-color: var(--re-accent);
+}
+
+/* Примечание в карточке 03. Property Valuation */
+.service-note {
+  margin: 1.35rem 0 0;
+  padding: 0.85rem 1rem;
+  background-color: var(--re-surface-alt);
+  border-left: 2px solid var(--re-accent);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--re-primary-dark);
+}
+
+/* =========================
+   TAILORED SOLUTIONS
+   ========================= */
+.tailored-solutions {
+  background-color: var(--re-primary);
+  color: #f6f4ef;
+  padding: clamp(2.25rem, 4.5vw, 3.75rem);
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.5rem 3rem;
+  align-items: start;
+}
+
+.tailored-solutions .service-category-label {
+  grid-column: 1 / -1;
+  color: #d4b483;
+  margin-bottom: 0;
+}
+
+.tailored-solutions h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.85rem);
+  font-weight: 500;
+  line-height: 1.1;
+  color: #ffffff;
+  margin: 0 0 1rem;
+}
+
+.tailored-solutions h2 em {
+  color: #d4b483;
+}
+
+.tailored-solutions p {
+  grid-column: 1;
+  font-size: 0.96rem;
+  color: rgba(246, 244, 239, 0.82);
+  margin: 0;
+  max-width: 52ch;
+}
+
+.tailored-solutions ul {
+  grid-column: 2;
+  grid-row: 2 / 4;
+  border-left: 1px solid rgba(246, 244, 239, 0.2);
+  padding-left: 2rem;
+}
+
+.tailored-solutions li {
+  color: #f6f4ef;
+}
+
+.tailored-solutions li::before {
+  background-color: #d4b483;
+}
+
+/* =========================
+   АДАПТИВНОСТЬ
+   ========================= */
+@media (max-width: 900px) {
+  .service-category {
+    grid-template-columns: 1fr;
+  }
+
+  .tailored-solutions {
+    grid-template-columns: 1fr;
+  }
+
+  .tailored-solutions ul {
+    grid-column: 1;
+    grid-row: auto;
+    border-left: none;
+    border-top: 1px solid rgba(246, 244, 239, 0.2);
+    padding-left: 0;
+    padding-top: 1.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .service-category-heading {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .service-category-number {
+    border-right: none;
+    border-bottom: 1px solid var(--re-border-strong);
+    padding-right: 0;
+    padding-bottom: 0.5rem;
+    width: fit-content;
+  }
+}
