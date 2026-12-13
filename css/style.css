@@ -1914,6 +1914,7 @@ mask-image: linear-gradient(
 
 
 
+
 /* ========================================
    LOCATIONS — ABSTRACT LIQUID
 ======================================== */
@@ -1924,34 +1925,31 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
-.locations-section::before,
-.locations-section::after {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    pointer-events: none;
-}
-
-/* LEFT FORM */
+/* First form — entering from the left edge */
 
 .locations-section::before {
+    content: "";
+    position: absolute;
+
     top: 390px;
+    left: -260px;
 
-    left: calc((100vw - 100%) / -2 - 180px);
+    width: 1050px;
+    height: 720px;
 
-    width: min(1050px, 85vw);
-    height: 760px;
+    z-index: 0;
+    pointer-events: none;
 
-    border-radius: 62% 38% 46% 54% / 35% 48% 52% 65%;
+    border-radius: 72% 28% 54% 46% / 42% 35% 65% 58%;
 
     background:
         radial-gradient(
-            ellipse at 42% 28%,
+            ellipse at 38% 28%,
             #91A995 0%,
-            #789681 12%,
-            #527761 27%,
-            #315D46 49%,
-            #1E4638 72%,
+            #789681 13%,
+            #527761 28%,
+            #315D46 53%,
+            #1E4638 78%,
             #153729 100%
         );
 
@@ -1960,29 +1958,34 @@ mask-image: linear-gradient(
         inset -45px -45px 85px rgba(5, 25, 17, 0.52),
         20px 35px 65px rgba(16, 43, 34, 0.2);
 
-    transform: translateX(-18%) rotate(-13deg);
+    transform: rotate(-13deg);
 }
 
-/* RIGHT FORM */
+/* Second form — entering from the right edge */
 
 .locations-section::after {
-    top: 1150px;
+    content: "";
+    position: absolute;
 
-    right: calc((100vw - 100%) / -2 - 180px);
+    top: 1120px;
+    right: -280px;
 
-    width: min(1120px, 88vw);
-    height: 820px;
+    width: 1120px;
+    height: 780px;
 
-    border-radius: 42% 58% 62% 38% / 48% 35% 65% 52%;
+    z-index: 0;
+    pointer-events: none;
+
+    border-radius: 35% 65% 68% 32% / 52% 38% 62% 48%;
 
     background:
         radial-gradient(
-            ellipse at 38% 27%,
+            ellipse at 42% 30%,
             #91A995 0%,
-            #789681 12%,
-            #527761 27%,
-            #315D46 49%,
-            #1E4638 72%,
+            #789681 13%,
+            #527761 28%,
+            #315D46 53%,
+            #1E4638 78%,
             #153729 100%
         );
 
@@ -1991,10 +1994,10 @@ mask-image: linear-gradient(
         inset -45px -45px 85px rgba(5, 25, 17, 0.52),
         -20px 35px 65px rgba(16, 43, 34, 0.2);
 
-    transform: translateX(18%) rotate(14deg);
+    transform: rotate(13deg);
 }
 
-/* CONTENT */
+/* Content above the liquid */
 
 .locations-container {
     position: relative;
@@ -2006,16 +2009,16 @@ mask-image: linear-gradient(
 @media (max-width: 1000px) {
     .locations-section::before {
         top: 350px;
-        width: 90vw;
+        left: -400px;
+        width: 950px;
         height: 680px;
-        transform: translateX(-25%) rotate(-12deg);
     }
 
     .locations-section::after {
-        top: 1100px;
-        width: 92vw;
-        height: 720px;
-        transform: translateX(25%) rotate(12deg);
+        top: 1050px;
+        right: -430px;
+        width: 1000px;
+        height: 700px;
     }
 }
 
@@ -2024,16 +2027,17 @@ mask-image: linear-gradient(
 @media (max-width: 600px) {
     .locations-section::before {
         top: 330px;
-        width: 100vw;
+        left: -490px;
+        width: 850px;
         height: 600px;
-        transform: translateX(-38%) rotate(-10deg);
     }
 
     .locations-section::after {
         top: 1000px;
-        width: 100vw;
+        right: -500px;
+        width: 880px;
         height: 620px;
-        transform: translateX(38%) rotate(11deg);
     }
 }
+
 
