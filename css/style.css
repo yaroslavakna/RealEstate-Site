@@ -657,8 +657,9 @@ p {
    SECTION 02 — ABOUT
 ======================================== */
 
-.about {
-    padding: 40px 0 50px;
+..about {
+    padding: 40px 0 0;
+    margin-bottom: 0;
     background: var(--color-background);
 }
 
