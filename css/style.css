@@ -1594,7 +1594,7 @@ mask-image: linear-gradient(
 
 .locations-section {
     position: relative;
-    padding: 9=40px 0 130px;
+    padding: 45px 0 130px;
     background: var(--color-background);
     overflow: hidden;
 }
