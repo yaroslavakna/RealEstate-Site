@@ -2088,3 +2088,15 @@ mask-image: linear-gradient(
 
     transform: rotate(-10deg);
 }
+/* SERVICES — LOCATIONS DIVIDER */
+
+.locations-section {
+    padding-top: 45px;
+}
+
+.locations-divider {
+    width: min(1320px, calc(100% - 80px));
+    height: 1px;
+    margin: 0 auto 45px;
+    background: rgba(30, 70, 56, 0.22);
+}
