@@ -1911,11 +1911,8 @@ mask-image: linear-gradient(
 }
 
 
-
-
-
 /* ========================================
-   LOCATIONS — SCULPTURAL GREEN RELIEF
+   LOCATIONS — ABSTRACT LIQUID
 ======================================== */
 
 .locations-section {
@@ -1924,140 +1921,109 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
+/* First organic form — left side */
+
 .locations-section::before {
     content: "";
     position: absolute;
+    top: 260px;
+    left: calc((100vw - 100%) / -2);
+    width: 850px;
+    height: 950px;
     z-index: 0;
     pointer-events: none;
 
-    top: 190px;
-    bottom: 0;
-    left: calc((100vw - 100%) / -2);
-    width: 100vw;
+    border-radius: 58% 42% 63% 37% / 39% 55% 45% 61%;
 
     background:
-        /* Main body of the sculptural form */
         radial-gradient(
-            ellipse 30% 13% at -2% 4%,
-            #426D52 0%,
-            #315B43 48%,
-            #1E4638 76%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 29% 13% at 17% 17%,
-            #315B46 0%,
-            #1E4638 58%,
-            #173C2D 82%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 30% 13% at 39% 32%,
-            #1E4638 0%,
-            #173C2D 60%,
-            #28523C 82%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 31% 14% at 62% 49%,
-            #315D45 0%,
-            #1E4638 58%,
-            #163B2D 82%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 30% 14% at 83% 70%,
-            #1E4638 0%,
-            #173D2E 60%,
-            #315D45 82%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 32% 15% at 103% 94%,
-            #426D52 0%,
-            #28513B 58%,
-            #173C2D 82%,
-            transparent 100%
+            ellipse at 32% 25%,
+            #829D87 0%,
+            #527761 24%,
+            #315D46 52%,
+            #1E4638 78%,
+            #153729 100%
         );
 
-    opacity: 0.98;
+    box-shadow:
+        inset 28px 24px 55px rgba(205, 222, 202, 0.28),
+        inset -38px -45px 75px rgba(5, 28, 19, 0.48),
+        18px 35px 65px rgba(16, 43, 34, 0.2);
+
+    transform: rotate(-18deg);
 }
 
-/* Sculptural highlights and shadows */
+/* Second organic form — right side */
 
 .locations-section::after {
     content: "";
     position: absolute;
+    top: 1050px;
+    right: calc((100vw - 100%) / -2);
+    width: 900px;
+    height: 1050px;
     z-index: 0;
     pointer-events: none;
 
-    top: 190px;
-    bottom: 0;
-    left: calc((100vw - 100%) / -2);
-    width: 100vw;
+    border-radius: 43% 57% 38% 62% / 55% 39% 61% 45%;
 
     background:
         radial-gradient(
-            ellipse 18% 8% at 3% 2%,
-            rgba(185, 204, 181, 0.48),
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 18% 8% at 19% 14%,
-            rgba(132, 164, 137, 0.3),
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 20% 8% at 41% 29%,
-            rgba(5, 28, 19, 0.42),
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 20% 8% at 63% 46%,
-            rgba(151, 177, 151, 0.3),
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 20% 9% at 84% 67%,
-            rgba(5, 28, 19, 0.42),
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse 20% 8% at 99% 91%,
-            rgba(178, 198, 174, 0.35),
-            transparent 100%
+            ellipse at 36% 30%,
+            #789780 0%,
+            #4D765B 23%,
+            #28533E 53%,
+            #1E4638 79%,
+            #123326 100%
         );
 
-    mix-blend-mode: soft-light;
+    box-shadow:
+        inset 30px 25px 60px rgba(205, 222, 202, 0.25),
+        inset -42px -48px 80px rgba(5, 28, 19, 0.5),
+        -18px 35px 70px rgba(16, 43, 34, 0.2);
+
+    transform: rotate(17deg);
 }
+
+/* Content above the liquid */
 
 .locations-container {
     position: relative;
     z-index: 1;
 }
 
+/* Tablet */
+
 @media (max-width: 1000px) {
-    .locations-section::before,
+    .locations-section::before {
+        left: -380px;
+        width: 700px;
+        height: 850px;
+    }
+
     .locations-section::after {
-        opacity: 0.65;
+        right: -420px;
+        width: 720px;
+        height: 850px;
     }
 }
+
+/* Mobile */
 
 @media (max-width: 600px) {
-    .locations-section::before,
+    .locations-section::before {
+        top: 260px;
+        left: -480px;
+        width: 650px;
+        height: 750px;
+        opacity: 0.75;
+    }
+
     .locations-section::after {
-        top: 220px;
-        opacity: 0.4;
+        top: 1000px;
+        right: -500px;
+        width: 650px;
+        height: 750px;
+        opacity: 0.75;
     }
 }
-
-@media (prefers-reduced-motion: reduce) {
-    .locations-section::before,
-    .locations-section::after {
-        animation: none;
-    }
-}
-
-
-
-
