@@ -2419,3 +2419,16 @@ mask-image: linear-gradient(
     margin-top: 0 !important;
     padding-top: 0 !important;
 }
+/* DEBUG — LOCATIONS GRID HEIGHT */
+
+.locations-grid {
+    outline: 2px solid red !important;
+}
+
+.locations-section {
+    outline: 2px solid blue !important;
+}
+
+.why-invest-section {
+    outline: 2px solid orange !important;
+}
