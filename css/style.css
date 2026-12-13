@@ -1913,8 +1913,9 @@ mask-image: linear-gradient(
 
 
 
+
 /* ========================================
-   LOCATIONS — SCULPTURAL LIQUID
+   LOCATIONS — SCULPTURAL GREEN RELIEF
 ======================================== */
 
 .locations-section {
@@ -1926,89 +1927,104 @@ mask-image: linear-gradient(
 .locations-section::before {
     content: "";
     position: absolute;
-    top: 230px;
-    left: 0;
-    right: 0;
-    bottom: 0;
     z-index: 0;
     pointer-events: none;
 
+    top: 190px;
+    bottom: 0;
+    left: calc((100vw - 100%) / -2);
+    width: 100vw;
+
     background:
+        /* Main body of the sculptural form */
         radial-gradient(
-            ellipse 25% 12% at 5% 4%,
-            #527761 0%,
-            #315D46 48%,
+            ellipse 30% 13% at -2% 4%,
+            #426D52 0%,
+            #315B43 48%,
+            #1E4638 76%,
             transparent 100%
         ),
         radial-gradient(
-            ellipse 28% 13% at 20% 17%,
-            #315D46 0%,
-            #1E4638 62%,
+            ellipse 29% 13% at 17% 17%,
+            #315B46 0%,
+            #1E4638 58%,
+            #173C2D 82%,
             transparent 100%
         ),
         radial-gradient(
-            ellipse 30% 13% at 43% 32%,
+            ellipse 30% 13% at 39% 32%,
             #1E4638 0%,
-            #173D2E 65%,
+            #173C2D 60%,
+            #28523C 82%,
             transparent 100%
         ),
         radial-gradient(
-            ellipse 29% 13% at 67% 48%,
-            #315D46 0%,
-            #1E4638 65%,
+            ellipse 31% 14% at 62% 49%,
+            #315D45 0%,
+            #1E4638 58%,
+            #163B2D 82%,
             transparent 100%
         ),
         radial-gradient(
-            ellipse 29% 13% at 83% 67%,
+            ellipse 30% 14% at 83% 70%,
             #1E4638 0%,
-            #153B2C 65%,
+            #173D2E 60%,
+            #315D45 82%,
             transparent 100%
         ),
         radial-gradient(
-            ellipse 30% 14% at 100% 88%,
-            #527761 0%,
-            #28543D 60%,
+            ellipse 32% 15% at 103% 94%,
+            #426D52 0%,
+            #28513B 58%,
+            #173C2D 82%,
             transparent 100%
         );
 
-    opacity: 0.92;
-    animation: locations-liquid-float 32s ease-in-out infinite alternate;
+    opacity: 0.98;
 }
+
+/* Sculptural highlights and shadows */
 
 .locations-section::after {
     content: "";
     position: absolute;
-    top: 230px;
-    left: 0;
-    right: 0;
-    bottom: 0;
     z-index: 0;
     pointer-events: none;
 
+    top: 190px;
+    bottom: 0;
+    left: calc((100vw - 100%) / -2);
+    width: 100vw;
+
     background:
         radial-gradient(
-            ellipse 20% 10% at 7% 5%,
-            rgba(178, 198, 178, 0.38),
+            ellipse 18% 8% at 3% 2%,
+            rgba(185, 204, 181, 0.48),
             transparent 100%
         ),
         radial-gradient(
-            ellipse 22% 11% at 24% 18%,
-            rgba(130, 160, 135, 0.24),
+            ellipse 18% 8% at 19% 14%,
+            rgba(132, 164, 137, 0.3),
             transparent 100%
         ),
         radial-gradient(
-            ellipse 24% 10% at 46% 33%,
-            rgba(8, 34, 23, 0.35),
+            ellipse 20% 8% at 41% 29%,
+            rgba(5, 28, 19, 0.42),
             transparent 100%
         ),
         radial-gradient(
-            ellipse 24% 11% at 70% 50%,
-            rgba(145, 170, 145, 0.2),
+            ellipse 20% 8% at 63% 46%,
+            rgba(151, 177, 151, 0.3),
             transparent 100%
         ),
         radial-gradient(
-            ellipse 23% 11% at 86% 69%,
-            rgba(8, 34, 23, 0.32),
+            ellipse 20% 9% at 84% 67%,
+            rgba(5, 28, 19, 0.42),
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 20% 8% at 99% 91%,
+            rgba(178, 198, 174, 0.35),
             transparent 100%
         );
 
@@ -2020,36 +2036,28 @@ mask-image: linear-gradient(
     z-index: 1;
 }
 
-@keyframes locations-liquid-float {
-    from {
-        transform: translateY(-8px) scale(1);
-    }
-
-    to {
-        transform: translateY(8px) scale(1.015);
-    }
-}
-
 @media (max-width: 1000px) {
     .locations-section::before,
     .locations-section::after {
-        opacity: 0.55;
+        opacity: 0.65;
     }
 }
 
 @media (max-width: 600px) {
     .locations-section::before,
     .locations-section::after {
-        top: 200px;
-        opacity: 0.35;
+        top: 220px;
+        opacity: 0.4;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .locations-section::before {
+    .locations-section::before,
+    .locations-section::after {
         animation: none;
     }
 }
+
 
 
 
