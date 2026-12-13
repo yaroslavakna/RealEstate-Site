@@ -2574,14 +2574,23 @@ mask-image: linear-gradient(
    FREQUENTLY ASKED QUESTIONS
 ======================================== */
 
+/* FAQ SECTION */
+
 .faq-section {
     position: relative;
+    isolation: isolate;
+    overflow: visible;
+
+    width: min(1320px, calc(100% - 80px));
+    margin-left: auto;
+    margin-right: auto;
+
     padding: 40px 0 110px;
-    background: var(--color-background, #ECECE6);
+    background: var(--color-background);
 }
 
 .faq-container {
-    width: min(1320px, calc(100% - 80px));
+    width: 100%;
     margin: 0 auto;
 }
 
