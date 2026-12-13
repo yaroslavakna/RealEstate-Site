@@ -1927,33 +1927,35 @@ mask-image: linear-gradient(
 
 /* FIRST LIQUID FORM — LEFT */
 
+/* FIRST LIQUID FORM — LEFT */
+
 .locations-section::before {
     content: "";
     position: absolute;
-    top: 390px;
-    left: -430px;
+    top: 420px;
+    left: -170px;
     width: 1250px;
-    height: 780px;
+    height: 570px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 62% 38% 48% 52% / 38% 42% 58% 62%;
+    border-radius: 48% 52% 42% 58% / 55% 38% 62% 45%;
 
     background:
         radial-gradient(
-            ellipse at 65% 45%,
-            #719184 0%,
-            #456D5C 35%,
-            #2B5544 68%,
+            ellipse at 55% 45%,
+            #789688 0%,
+            #527866 38%,
+            #315C49 72%,
             #1E4638 100%
         );
 
     box-shadow:
-        inset -35px -30px 70px rgba(12, 39, 29, 0.3),
-        inset 25px 20px 65px rgba(190, 211, 195, 0.18),
+        inset 25px 20px 65px rgba(190, 211, 195, 0.2),
+        inset -30px -25px 70px rgba(12, 39, 29, 0.28),
         0 25px 70px rgba(20, 45, 34, 0.12);
 
-    transform: rotate(-13deg);
+    transform: rotate(-9deg);
 }
 
 /* SECOND LIQUID FORM — RIGHT */
@@ -1961,30 +1963,30 @@ mask-image: linear-gradient(
 .locations-section::after {
     content: "";
     position: absolute;
-    top: 1120px;
-    right: -430px;
-    width: 1350px;
-    height: 850px;
+    top: 1250px;
+    right: -170px;
+    width: 1300px;
+    height: 590px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 42% 58% 62% 38% / 48% 35% 65% 52%;
+    border-radius: 52% 48% 58% 42% / 42% 58% 42% 58%;
 
     background:
         radial-gradient(
-            ellipse at 35% 45%,
+            ellipse at 45% 50%,
             #789688 0%,
-            #4D7563 35%,
-            #2B5544 70%,
+            #527866 38%,
+            #315C49 72%,
             #1E4638 100%
         );
 
     box-shadow:
-        inset 35px 25px 70px rgba(190, 211, 195, 0.16),
-        inset -35px -30px 75px rgba(12, 39, 29, 0.3),
+        inset 25px 20px 65px rgba(190, 211, 195, 0.2),
+        inset -30px -25px 70px rgba(12, 39, 29, 0.28),
         0 25px 70px rgba(20, 45, 34, 0.12);
 
-    transform: rotate(13deg);
+    transform: rotate(9deg);
 }
 
 /* Content above the liquid */
