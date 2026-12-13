@@ -2093,7 +2093,7 @@ mask-image: linear-gradient(
 .locations-divider {
     width: 92%;
     height: 1px;
-    margin: 0 auto 45px;
+    margin: 0 auto 20px;
 
     background: linear-gradient(
         90deg,
