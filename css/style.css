@@ -1925,74 +1925,64 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
-/* First form — entering from the left edge */
+/* FIRST LIQUID FORM — LEFT */
 
 .locations-section::before {
     content: "";
     position: absolute;
-
     top: 390px;
-    left: -260px;
-
-    width: 1050px;
-    height: 720px;
-
+    left: -430px;
+    width: 1250px;
+    height: 780px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 72% 28% 54% 46% / 42% 35% 65% 58%;
+    border-radius: 62% 38% 48% 52% / 38% 42% 58% 62%;
 
     background:
         radial-gradient(
-            ellipse at 38% 28%,
-            #91A995 0%,
-            #789681 13%,
-            #527761 28%,
-            #315D46 53%,
-            #1E4638 78%,
-            #153729 100%
+            ellipse at 65% 45%,
+            #719184 0%,
+            #456D5C 35%,
+            #2B5544 68%,
+            #1E4638 100%
         );
 
     box-shadow:
-        inset 35px 25px 65px rgba(210, 228, 207, 0.3),
-        inset -45px -45px 85px rgba(5, 25, 17, 0.52),
-        20px 35px 65px rgba(16, 43, 34, 0.2);
+        inset -35px -30px 70px rgba(12, 39, 29, 0.3),
+        inset 25px 20px 65px rgba(190, 211, 195, 0.18),
+        0 25px 70px rgba(20, 45, 34, 0.12);
 
     transform: rotate(-13deg);
 }
 
-/* Second form — entering from the right edge */
+/* SECOND LIQUID FORM — RIGHT */
 
 .locations-section::after {
     content: "";
     position: absolute;
-
     top: 1120px;
-    right: -280px;
-
-    width: 1120px;
-    height: 780px;
-
+    right: -430px;
+    width: 1350px;
+    height: 850px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 35% 65% 68% 32% / 52% 38% 62% 48%;
+    border-radius: 42% 58% 62% 38% / 48% 35% 65% 52%;
 
     background:
         radial-gradient(
-            ellipse at 42% 30%,
-            #91A995 0%,
-            #789681 13%,
-            #527761 28%,
-            #315D46 53%,
-            #1E4638 78%,
-            #153729 100%
+            ellipse at 35% 45%,
+            #789688 0%,
+            #4D7563 35%,
+            #2B5544 70%,
+            #1E4638 100%
         );
 
     box-shadow:
-        inset 35px 25px 65px rgba(210, 228, 207, 0.28),
-        inset -45px -45px 85px rgba(5, 25, 17, 0.52),
-        -20px 35px 65px rgba(16, 43, 34, 0.2);
+        inset 35px 25px 70px rgba(190, 211, 195, 0.16),
+        inset -35px -30px 75px rgba(12, 39, 29, 0.3),
+        0 25px 70px rgba(20, 45, 34, 0.12);
 
     transform: rotate(13deg);
 }
