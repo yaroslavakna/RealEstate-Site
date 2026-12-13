@@ -2088,17 +2088,3 @@ mask-image: linear-gradient(
 
     transform: rotate(-10deg);
 }
-/* LOCATIONS DIVIDER */
-
-.locations-divider {
-    width: 92%;
-    height: 1px;
-    margin: 0 auto 30px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(0, 0, 0, 0.65) 15%,
-        rgba(0, 0, 0, 0.65) 85%,
-        transparent
-    );
-}
