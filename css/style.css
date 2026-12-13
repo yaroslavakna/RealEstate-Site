@@ -2091,13 +2091,9 @@ mask-image: linear-gradient(
 /* LOCATIONS DIVIDER */
 
 .locations-divider {
-    position: relative;
-    z-index: 2;
-
-    width: 75%;
+    width: 92%;
     height: 1px;
-    margin: -15px auto 20px;
-
+    margin: 0 auto;
     background: linear-gradient(
         90deg,
         transparent,
