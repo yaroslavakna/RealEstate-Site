@@ -1664,6 +1664,25 @@ mask-image: linear-gradient(
     grid-row: span 4;
 }
 
+/* LOCATION GALLERY — CARD REPOSITIONING */
+
+/* Carpathians */
+.locations-grid > .location-card:nth-child(6) {
+    grid-column: 1 / span 8;
+    grid-row: span 6;
+}
+
+/* Uzhhorod */
+.locations-grid > .location-card:nth-child(7) {
+    grid-column: 1 / span 4;
+    grid-row: span 3;
+}
+
+/* Taryan Towers */
+.locations-grid > .location-card:nth-child(8) {
+    grid-column: 1 / span 4;
+    grid-row: span 3;
+}
 /* Dnipro — extend downwards */
 
 .locations-grid > .location-card:nth-child(15) {
