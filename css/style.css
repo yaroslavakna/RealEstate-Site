@@ -3053,7 +3053,7 @@ mask-image: linear-gradient(
 /* Left composition */
 .faq-halftone-left {
     width: 1020px;
-    height: 1020px;
+    height: 1000px;
     left: -480px;
     bottom: 100px;
 }
