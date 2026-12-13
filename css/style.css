@@ -1063,7 +1063,7 @@ p {
 .services-slider-section {
     position: relative;
     padding-top: 55px;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
 }
 
 .services-slider-section::before {
