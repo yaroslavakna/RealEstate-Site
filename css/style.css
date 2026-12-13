@@ -2432,3 +2432,10 @@ mask-image: linear-gradient(
 .why-invest-section {
     outline: 2px solid orange !important;
 }
+/* REDUCE EMPTY GRID SPACE */
+
+.locations-grid {
+    grid-auto-rows: 70px !important;
+    row-gap: 12px !important;
+    align-content: start !important;
+}
