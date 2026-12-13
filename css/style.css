@@ -4174,12 +4174,16 @@ body {
     }
 }
 
+html {
+    background: blue !important;
+}
+
 body {
     background: red !important;
 }
 
-html {
-    background: blue !important;
+main {
+    background: yellow !important;
 }
 
 footer {
