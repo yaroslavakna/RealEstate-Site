@@ -1925,21 +1925,20 @@ mask-image: linear-gradient(
     overflow: hidden;
 }
 
-/* FIRST LIQUID FORM — LEFT */
 
 /* FIRST LIQUID FORM — LEFT */
 
 .locations-section::before {
     content: "";
     position: absolute;
-    top: 420px;
-    left: -170px;
-    width: 1250px;
-    height: 570px;
+    top: 350px;
+    left: -100px;
+    width: 620px;
+    height: 1150px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 48% 52% 42% 58% / 55% 38% 62% 45%;
+    border-radius: 48% 52% 38% 62% / 25% 30% 70% 75%;
 
     background:
         radial-gradient(
@@ -1955,7 +1954,7 @@ mask-image: linear-gradient(
         inset -30px -25px 70px rgba(12, 39, 29, 0.28),
         0 25px 70px rgba(20, 45, 34, 0.12);
 
-    transform: rotate(-9deg);
+    transform: rotate(-12deg);
 }
 
 /* SECOND LIQUID FORM — RIGHT */
@@ -1964,13 +1963,13 @@ mask-image: linear-gradient(
     content: "";
     position: absolute;
     top: 1250px;
-    right: -170px;
-    width: 1300px;
-    height: 590px;
+    right: -100px;
+    width: 650px;
+    height: 1200px;
     z-index: 0;
     pointer-events: none;
 
-    border-radius: 52% 48% 58% 42% / 42% 58% 42% 58%;
+    border-radius: 52% 48% 62% 38% / 30% 25% 75% 70%;
 
     background:
         radial-gradient(
@@ -1986,7 +1985,7 @@ mask-image: linear-gradient(
         inset -30px -25px 70px rgba(12, 39, 29, 0.28),
         0 25px 70px rgba(20, 45, 34, 0.12);
 
-    transform: rotate(9deg);
+    transform: rotate(12deg);
 }
 
 /* Content above the liquid */
