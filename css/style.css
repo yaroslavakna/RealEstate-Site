@@ -2444,3 +2444,16 @@ mask-image: linear-gradient(
 .why-invest-section {
     background: rgba(0, 255, 0, 0.12) !important;
 }
+/* REMOVE GAP BETWEEN LOCATIONS AND WHY INVEST */
+
+.locations-section + .why-invest-section {
+    margin-top: -100px !important;
+}
+
+.locations-section {
+    margin-bottom: 0 !important;
+}
+
+.why-invest-section {
+    margin-top: 0 !important;
+}
