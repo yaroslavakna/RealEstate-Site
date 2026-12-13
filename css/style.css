@@ -1932,7 +1932,7 @@ mask-image: linear-gradient(
     content: "";
     position: absolute;
     top: 350px;
-    left: 40px;
+    left: 55px;
     width: 620px;
     height: 1150px;
     z-index: 0;
@@ -1963,7 +1963,7 @@ mask-image: linear-gradient(
     content: "";
     position: absolute;
     top: 1250px;
-    right: -100px;
+    right: 55px;
     width: 650px;
     height: 1200px;
     z-index: 0;
