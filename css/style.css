@@ -4174,4 +4174,33 @@ body {
     }
 }
 
+.destinations-explore {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
 
+.destinations-explore-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 28px;
+    background: #1E4638;
+    color: #F6F7F4;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.destinations-explore-button:hover {
+    background: #4D7C6B;
+    transform: translateY(-3px);
+}
+
+.destinations-explore-button span {
+    font-size: 18px;
+    line-height: 1;
+}
