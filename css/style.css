@@ -5456,3 +5456,601 @@ body {
         right: -300px;
     }
 }
+/* =========================================
+   HOW TO BUY PROPERTY PAGE
+========================================= */
+
+.how-to-buy-page {
+    background: #F6F7F4;
+    color: #141D1A;
+    overflow-x: hidden;
+}
+
+/* GENERAL */
+
+.how-to-buy-page section {
+    position: relative;
+}
+
+.how-to-buy-page .buy-container {
+    width: min(1320px, calc(100% - 100px));
+    margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.buy-hero {
+    position: relative;
+    min-height: 650px;
+    padding: 100px 0 90px;
+    display: flex;
+    align-items: center;
+    background: #E5EBE6;
+    overflow: hidden;
+}
+
+.buy-hero::before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    right: -180px;
+    top: -180px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(77, 124, 107, 0.16),
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.buy-hero .buy-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 50%;
+    padding-right: 50px;
+}
+
+.buy-hero h1 {
+    max-width: 700px;
+    margin: 0 0 30px;
+    color: #1E4638;
+    font-size: clamp(42px, 5.5vw, 76px);
+    line-height: 1.04;
+    font-weight: 500;
+    letter-spacing: -3px;
+}
+
+.buy-hero p {
+    max-width: 560px;
+    color: #52635B;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.buy-hero .buy-hero-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 46%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.buy-hero .buy-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.buy-intro {
+    padding: 110px 0 90px;
+}
+
+.buy-intro .buy-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.buy-intro h2 {
+    margin: 0;
+    color: #1E4638;
+    font-size: clamp(32px, 4vw, 50px);
+    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.buy-intro p {
+    margin: 0 0 18px;
+    color: #56645D;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.buy-section-heading {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.buy-section-heading span {
+    display: block;
+    margin-bottom: 18px;
+    color: #4D7C6B;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.buy-section-heading h2 {
+    margin: 0;
+    color: #1E4638;
+    font-size: clamp(36px, 4.5vw, 58px);
+    line-height: 1.08;
+    font-weight: 500;
+    letter-spacing: -2px;
+}
+
+/* =========================================
+   BUYING STEPS
+========================================= */
+
+.buy-steps-section {
+    padding: 90px 0 120px;
+    background: #F6F7F4;
+}
+
+.buy-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.buy-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 45px;
+    padding: 55px 0;
+    border-top: 1px solid rgba(30, 70, 56, 0.18);
+}
+
+.buy-step:last-child {
+    border-bottom: 1px solid rgba(30, 70, 56, 0.18);
+}
+
+.buy-step-number {
+    color: #C59B5F;
+    font-size: 52px;
+    line-height: 1;
+    font-weight: 400;
+    letter-spacing: -2px;
+}
+
+.buy-step-content {
+    max-width: 850px;
+}
+
+.buy-step h3 {
+    margin: 0 0 22px;
+    color: #1E4638;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.2;
+    font-weight: 500;
+    letter-spacing: -0.8px;
+}
+
+.buy-step p {
+    margin: 0 0 18px;
+    color: #59665F;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.buy-step p:last-child {
+    margin-bottom: 0;
+}
+
+.buy-step ul {
+    margin: 20px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.buy-step li {
+    position: relative;
+    margin-bottom: 13px;
+    padding-left: 25px;
+    color: #59665F;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.buy-step li::before {
+    content: "";
+    position: absolute;
+    top: 11px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #4D7C6B;
+}
+
+.buy-step strong {
+    color: #1E4638;
+    font-weight: 600;
+}
+
+/* =========================================
+   COSTS SECTION
+========================================= */
+
+.buy-costs-section {
+    position: relative;
+    padding: 110px 0 130px;
+    background: #E5EBE6;
+    overflow: hidden;
+}
+
+.buy-costs-section::after {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -250px;
+    bottom: -300px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(77, 124, 107, 0.13),
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.buy-costs-section .buy-container {
+    position: relative;
+    z-index: 1;
+}
+
+.buy-costs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.buy-cost-card {
+    min-height: 250px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(30, 70, 56, 0.09);
+    border-radius: 5px;
+    transition: transform 0.35s ease, background 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.buy-cost-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 18px 45px rgba(30, 70, 56, 0.08);
+}
+
+.buy-cost-card span,
+.buy-cost-number {
+    color: #C59B5F;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.buy-cost-card h3 {
+    margin: 35px 0 15px;
+    color: #1E4638;
+    font-size: 23px;
+    line-height: 1.25;
+    font-weight: 500;
+}
+
+.buy-cost-card p {
+    margin: 0;
+    color: #65716A;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.buy-bottom-cta {
+    position: relative;
+    margin: 100px auto;
+    width: min(1320px, calc(100% - 100px));
+    padding: 75px 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(125deg, #1E4638, #315E4C);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.buy-bottom-cta::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    right: -100px;
+    top: -250px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(255, 255, 255, 0.025),
+        0 0 0 70px rgba(255, 255, 255, 0.02);
+    pointer-events: none;
+}
+
+.buy-bottom-cta h2 {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+    margin: 0 0 15px;
+    color: #F6F7F4;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.buy-bottom-cta p {
+    position: relative;
+    z-index: 1;
+    max-width: 550px;
+    margin: 0;
+    color: rgba(246, 247, 244, 0.72);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.buy-bottom-cta a {
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 18px 26px;
+    color: #1E4638;
+    background: #E5EBE6;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.buy-bottom-cta a:hover {
+    background: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.buy-bottom-cta a span {
+    font-size: 18px;
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .buy-hero {
+        min-height: 560px;
+    }
+
+    .buy-hero .buy-hero-content {
+        width: 55%;
+        padding-right: 30px;
+    }
+
+    .buy-hero .buy-hero-image {
+        width: 43%;
+    }
+
+    .buy-intro .buy-container {
+        gap: 50px;
+    }
+
+    .buy-costs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .buy-bottom-cta {
+        padding: 60px 50px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .how-to-buy-page .buy-container {
+        width: calc(100% - 40px);
+    }
+
+    /* HERO */
+
+    .buy-hero {
+        min-height: auto;
+        padding: 75px 0 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .buy-hero .buy-hero-content {
+        width: 100%;
+        padding: 0 20px 45px;
+    }
+
+    .buy-hero h1 {
+        font-size: clamp(38px, 10vw, 54px);
+        letter-spacing: -1.8px;
+    }
+
+    .buy-hero p {
+        font-size: 15px;
+    }
+
+    .buy-hero .buy-hero-image {
+        position: relative;
+        width: 100%;
+        height: 330px;
+    }
+
+    /* INTRO */
+
+    .buy-intro {
+        padding: 75px 0;
+    }
+
+    .buy-intro .buy-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .buy-intro h2 {
+        font-size: 36px;
+    }
+
+    .buy-intro p {
+        font-size: 15px;
+    }
+
+    /* HEADINGS */
+
+    .buy-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .buy-section-heading h2 {
+        font-size: 39px;
+        letter-spacing: -1.2px;
+    }
+
+    /* STEPS */
+
+    .buy-steps-section {
+        padding: 70px 0 85px;
+    }
+
+    .buy-step {
+        grid-template-columns: 55px 1fr;
+        gap: 18px;
+        padding: 35px 0;
+    }
+
+    .buy-step-number {
+        font-size: 34px;
+    }
+
+    .buy-step h3 {
+        font-size: 25px;
+        margin-bottom: 17px;
+    }
+
+    .buy-step p,
+    .buy-step li {
+        font-size: 14px;
+    }
+
+    /* COSTS */
+
+    .buy-costs-section {
+        padding: 75px 0 85px;
+    }
+
+    .buy-costs-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .buy-cost-card {
+        min-height: 210px;
+        padding: 28px;
+    }
+
+    .buy-cost-card h3 {
+        margin-top: 25px;
+        font-size: 22px;
+    }
+
+    /* CTA */
+
+    .buy-bottom-cta {
+        width: calc(100% - 40px);
+        margin: 65px auto;
+        padding: 45px 28px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .buy-bottom-cta h2 {
+        font-size: 34px;
+    }
+
+    .buy-bottom-cta p {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .buy-hero h1 {
+        font-size: 36px;
+    }
+
+    .buy-step {
+        grid-template-columns: 42px 1fr;
+        gap: 12px;
+    }
+
+    .buy-step-number {
+        font-size: 29px;
+    }
+
+    .buy-step h3 {
+        font-size: 22px;
+    }
+
+    .buy-bottom-cta h2 {
+        font-size: 30px;
+    }
+}
