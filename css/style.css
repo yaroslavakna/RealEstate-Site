@@ -5404,3 +5404,55 @@ body {
         right: -320px;
     }
 }
+
+/* INVESTING — HALFTONE CIRCLES POSITIONING */
+
+/* Shared left circles */
+
+.investing-halftone-left {
+    width: 900px;
+    height: 900px;
+    left: -480px;
+    top: 250px;
+}
+
+.investing-halftone-left-extra {
+    width: 850px;
+    height: 850px;
+    left: -600px;
+    top: 1250px;
+}
+
+/* Shared right circle */
+
+.investing-halftone-right {
+    width: 780px;
+    height: 780px;
+    right: -350px;
+    top: 850px;
+}
+
+/* Additional right circle — FOR LIVING only */
+
+.investing-halftone-living-right {
+    width: 780px;
+    height: 780px;
+    right: -430px;
+    top: 1450px;
+}
+
+@media (max-width: 768px) {
+    .investing-halftone-left,
+    .investing-halftone-left-extra {
+        width: 500px;
+        height: 500px;
+        left: -350px;
+    }
+
+    .investing-halftone-right,
+    .investing-halftone-living-right {
+        width: 480px;
+        height: 480px;
+        right: -300px;
+    }
+}
