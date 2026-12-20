@@ -909,7 +909,10 @@
 
 
 <script>
+
 document.addEventListener("DOMContentLoaded", function () {
+
+    // Category tabs
     const tabs = document.querySelectorAll(".investing-tab");
     const panels = document.querySelectorAll(".investing-tab-panel");
 
@@ -938,7 +941,87 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
     });
+
+
+    // Temporary image collection
+    const images = {
+        hero: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+
+        living: [
+            "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500",
+            "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=500",
+            "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
+            "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500",
+            "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500",
+            "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500",
+            "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=500",
+            "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500",
+            "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=500",
+            "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500",
+            "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500",
+            "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=500",
+            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500",
+            "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=500",
+            "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500",
+            "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+            "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=500",
+            "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=500",
+            "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=500",
+            "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=500",
+            "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=500",
+            "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=500"
+        ],
+
+        business: [
+            "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500",
+            "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500",
+            "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=500",
+            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500",
+            "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500",
+            "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500",
+            "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=500",
+            "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500",
+            "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=500",
+            "https://images.unsplash.com/photo-1497366216548-37526070297c?w=500",
+            "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=500",
+            "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=500"
+        ]
+    };
+
+
+    // Set hero image
+    const heroImage = document.querySelector(".investing-hero-image img");
+
+    if (heroImage) {
+        heroImage.src = images.hero;
+    }
+
+
+    // Set living images
+    const livingImages = document.querySelectorAll(
+        "#living-panel .investing-benefit-image img"
+    );
+
+    livingImages.forEach(function (img, index) {
+        if (images.living[index]) {
+            img.src = images.living[index];
+        }
+    });
+
+
+    // Set business images
+    const businessImages = document.querySelectorAll(
+        "#business-panel .investing-benefit-image img"
+    );
+
+    businessImages.forEach(function (img, index) {
+        if (images.business[index]) {
+            img.src = images.business[index];
+        }
+    });
+
 });
+
 </script>
 
 </body>
