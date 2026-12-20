@@ -5420,7 +5420,7 @@ body {
     width: 850px;
     height: 850px;
     left: -600px;
-    top: 1250px;
+    top: 2200px;
 }
 
 /* Shared right circle */
@@ -5438,7 +5438,7 @@ body {
     width: 780px;
     height: 780px;
     right: -430px;
-    top: 2200px;
+    top: 2600px;
 }
 
 @media (max-width: 768px) {
