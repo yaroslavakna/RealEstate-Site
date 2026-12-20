@@ -5290,3 +5290,64 @@ body {
         line-height: 1.8;
     }
 }
+
+/* HALFTONE DOTS — INVESTING BENEFITS BACKGROUND */
+
+.investing-page .investing-content-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.investing-page .investing-content-section::before,
+.investing-page .investing-content-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    pointer-events: none;
+    background-image: radial-gradient(
+        circle,
+        rgba(30, 70, 56, 0.24) 1.5px,
+        transparent 1.8px
+    );
+    background-size: 12px 12px;
+    mask-image: radial-gradient(
+        circle,
+        black 0%,
+        rgba(0, 0, 0, 0.75) 45%,
+        transparent 72%
+    );
+    -webkit-mask-image: radial-gradient(
+        circle,
+        black 0%,
+        rgba(0, 0, 0, 0.75) 45%,
+        transparent 72%
+    );
+}
+
+.investing-page .investing-content-section::before {
+    top: 180px;
+    left: -110px;
+}
+
+.investing-page .investing-content-section::after {
+    top: 650px;
+    right: -110px;
+}
+
+.investing-page .investing-benefits-list {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .investing-page .investing-content-section::before,
+    .investing-page .investing-content-section::after {
+        width: 190px;
+        height: 190px;
+        opacity: 0.65;
+    }
+}
