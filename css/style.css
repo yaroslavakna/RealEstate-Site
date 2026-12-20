@@ -5376,3 +5376,92 @@ body {
     padding-top: 0 !important;
     margin-top: 0 !important;
 }
+
+/* INVESTING SECTION — WIDER LAYOUT */
+
+.investing-page .investing-content-section {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: clamp(25px, 6vw, 100px);
+    padding-right: clamp(25px, 6vw, 100px);
+    overflow: visible;
+}
+
+.investing-page .investing-content-section::before,
+.investing-page .investing-content-section::after {
+    z-index: 0;
+}
+
+.investing-page .investing-tabs,
+.investing-page .investing-section-heading,
+.investing-page .investing-tab-panel {
+    position: relative;
+    z-index: 1;
+}
+
+/* INVESTING — HALFTONE BACKGROUND */
+
+.investing-page .investing-content-section {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+}
+
+/* Halftone circles */
+
+.investing-halftone {
+    position: absolute;
+    pointer-events: none;
+    border-radius: 50%;
+    z-index: -1;
+
+    background-image:
+        radial-gradient(#1E4638 42%, transparent 43%),
+        radial-gradient(#1E4638 42%, transparent 43%);
+    background-size: 14px 14px;
+    background-position: 0 0, 7px 7px;
+
+    -webkit-mask-image: radial-gradient(
+        circle,
+        rgba(0, 0, 0, 1) 18%,
+        rgba(0, 0, 0, 0.55) 48%,
+        transparent 72%
+    );
+
+    mask-image: radial-gradient(
+        circle,
+        rgba(0, 0, 0, 1) 18%,
+        rgba(0, 0, 0, 0.55) 48%,
+        transparent 72%
+    );
+}
+
+.investing-halftone-left {
+    width: 900px;
+    height: 900px;
+    left: -480px;
+    top: 250px;
+}
+
+.investing-halftone-right {
+    width: 780px;
+    height: 780px;
+    right: -350px;
+    top: 850px;
+}
+
+@media (max-width: 768px) {
+    .investing-halftone-left {
+        width: 550px;
+        height: 550px;
+        left: -350px;
+    }
+
+    .investing-halftone-right {
+        width: 500px;
+        height: 500px;
+        right: -320px;
+    }
+}
