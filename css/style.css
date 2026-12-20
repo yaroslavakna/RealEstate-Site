@@ -5235,3 +5235,30 @@ body {
         letter-spacing: 1px;
     }
 }
+
+/* INVESTING HERO — LARGER TYPOGRAPHY */
+
+.investing-page .investing-hero-content h1 {
+    font-size: clamp(48px, 5.2vw, 76px);
+    line-height: 1.05;
+    letter-spacing: -2.5px;
+    max-width: 650px;
+}
+
+.investing-page .investing-hero-content p {
+    font-size: clamp(17px, 1.35vw, 20px);
+    line-height: 1.8;
+    max-width: 540px;
+}
+
+@media (max-width: 768px) {
+    .investing-page .investing-hero-content h1 {
+        font-size: clamp(38px, 9vw, 54px);
+        letter-spacing: -1.5px;
+    }
+
+    .investing-page .investing-hero-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
