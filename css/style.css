@@ -5351,3 +5351,28 @@ body {
         opacity: 0.65;
     }
 }
+
+/* REMOVE TOP GAP ON INVESTING PAGE */
+
+.investing-page {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.investing-page .investing-hero {
+    margin-top: 0 !important;
+}
+
+.investing-page .investing-content-section {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.investing-page .investing-tabs {
+    margin-top: 35px !important;
+}
+
+.investing-page main {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
