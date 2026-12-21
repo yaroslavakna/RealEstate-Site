@@ -5458,3 +5458,77 @@ body {
 }
 
 
+/* ========================================
+   HERO — INTERACTIVE NAVIGATION CARDS
+======================================== */
+
+.hero-stats .stat-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-height: 96px;
+    padding: 17px 42px 17px 22px;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hero-stats .stat-card:hover {
+    transform: translateX(-6px);
+    background: rgba(246, 247, 244, 0.25);
+    border-color: rgba(255, 255, 255, 0.55);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.14);
+}
+
+.hero-stats .stat-number {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    line-height: 1;
+    color: #E3C49A;
+}
+
+.hero-stats .stat-label {
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: rgba(246, 247, 244, 0.88);
+}
+
+.stat-link-arrow {
+    position: absolute;
+    top: 19px;
+    right: 19px;
+    font-size: 17px;
+    color: #E3C49A;
+    transition: transform 0.3s ease;
+}
+
+.hero-stats .stat-card:hover .stat-link-arrow {
+    transform: translate(3px, -3px);
+}
+
+.hero-stats .stat-card:focus-visible {
+    outline: 2px solid #E3C49A;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .hero-stats .stat-card {
+        min-height: 85px;
+        padding: 14px 38px 14px 17px;
+    }
+
+    .hero-stats .stat-number {
+        font-size: 24px;
+    }
+
+    .hero-stats .stat-label {
+        font-size: 10px;
+    }
+}
+
