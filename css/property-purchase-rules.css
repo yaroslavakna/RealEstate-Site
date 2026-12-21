@@ -1,21 +1,31 @@
 
-/* =========================================================
-   PROPERTY PURCHASE RULES
-   ATELIER REAL ESTATE
-   ========================================================= */
+/* =====================================================
+   ATELIER — PROPERTY PURCHASE RULES
+   Independent stylesheet
+   ===================================================== */
+
+/* -------------------------
+   01. VARIABLES & RESET
+------------------------- */
 
 .property-rules-page {
     --rules-bg: #F6F7F4;
-    --rules-card: #E9EFEB;
+    --rules-card: #E5EBE6;
     --rules-green: #1E4638;
     --rules-green-light: #4D7C6B;
     --rules-text: #141D1A;
-    --rules-muted: #68746D;
-    --rules-border: rgba(30, 70, 56, 0.14);
+    --rules-muted: #68756E;
+    --rules-border: #D7DFD9;
     --rules-gold: #C59B5F;
+    --rules-white: #FFFFFF;
 
+    margin: 0;
+    padding: 0;
     background: var(--rules-bg);
     color: var(--rules-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
     overflow-x: hidden;
 }
 
@@ -25,53 +35,164 @@
     box-sizing: border-box;
 }
 
-.property-rules-page a {
-    color: inherit;
-    text-decoration: none;
-}
-
 .property-rules-page img {
     display: block;
     max-width: 100%;
 }
 
-/* =========================================================
-   HEADER
-   ========================================================= */
+.property-rules-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.property-rules-page button,
+.property-rules-page input {
+    font: inherit;
+}
+
+.property-rules-page h1,
+.property-rules-page h2,
+.property-rules-page h3,
+.property-rules-page h4,
+.property-rules-page p {
+    margin-top: 0;
+}
+
+.property-rules-page p {
+    color: var(--rules-muted);
+}
+
+.property-rules-page ul {
+    margin-top: 15px;
+}
+
+.property-rules-page .rules-container {
+    width: min(1240px, calc(100% - 100px));
+    margin: 0 auto;
+}
+
+.property-rules-page .rules-eyebrow {
+    display: block;
+    color: var(--rules-green-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    line-height: 1.5;
+}
+
+.property-rules-page .rules-index {
+    color: var(--rules-muted);
+    font-size: 10px;
+    letter-spacing: 0.13em;
+}
+
+
+/* -------------------------
+   02. HEADER
+------------------------- */
 
 .property-rules-page .site-header {
     position: relative;
     z-index: 20;
+    width: 100%;
+    background: var(--rules-bg);
+    border-bottom: 1px solid rgba(30, 70, 56, 0.08);
 }
 
 .property-rules-page .header-container {
-    width: min(100% - 80px, 1440px);
+    width: min(1440px, calc(100% - 100px));
+    min-height: 88px;
     margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
 }
 
-/* =========================================================
-   HERO
-   ========================================================= */
+.property-rules-page .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: var(--rules-green);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+}
+
+.property-rules-page .logo span {
+    display: block;
+    margin-top: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.28em;
+}
+
+.property-rules-page .main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+}
+
+.property-rules-page .main-navigation a {
+    color: #46554D;
+    font-size: 11px;
+    transition: color 0.25s ease;
+}
+
+.property-rules-page .main-navigation a:hover {
+    color: var(--rules-green-light);
+}
+
+.property-rules-page .header-consultation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 44px;
+    padding: 0 21px;
+    background: var(--rules-green);
+    color: white;
+    border-radius: 50px;
+    font-size: 11px;
+    transition: background 0.25s ease, transform 0.25s ease;
+    flex-shrink: 0;
+}
+
+.property-rules-page .header-consultation:hover {
+    background: var(--rules-green-light);
+    transform: translateY(-2px);
+}
+
+.property-rules-page .header-consultation span {
+    font-size: 15px;
+}
+
+
+/* -------------------------
+   03. HERO
+------------------------- */
 
 .property-rules-page .rules-hero {
     position: relative;
-    min-height: 610px;
-    width: 100%;
     display: flex;
     align-items: flex-end;
+    min-height: 660px;
+    width: 100%;
     overflow: hidden;
-    background: #243A31;
-    color: #fff;
+    background: #243C32;
 }
 
 .property-rules-page .rules-hero-image {
     position: absolute;
     inset: 0;
+    z-index: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center 55%;
-    z-index: 0;
 }
 
 .property-rules-page .rules-hero-overlay {
@@ -81,13 +202,13 @@
     background:
         linear-gradient(
             90deg,
-            rgba(12, 30, 23, 0.88) 0%,
-            rgba(12, 30, 23, 0.58) 48%,
-            rgba(12, 30, 23, 0.12) 100%
+            rgba(13, 30, 23, 0.82) 0%,
+            rgba(13, 30, 23, 0.53) 48%,
+            rgba(13, 30, 23, 0.12) 100%
         ),
         linear-gradient(
             0deg,
-            rgba(10, 25, 19, 0.55),
+            rgba(13, 30, 23, 0.48),
             transparent 65%
         );
 }
@@ -95,220 +216,181 @@
 .property-rules-page .rules-hero-content {
     position: relative;
     z-index: 2;
-    width: min(100% - 100px, 1380px);
+    width: min(900px, calc(100% - 100px));
     margin: 0 auto;
-    padding: 110px 0 105px;
+    padding: 100px 0 115px;
 }
 
-.property-rules-page .rules-eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    margin-bottom: 28px;
-    color: #D9E5DD;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-}
-
-.property-rules-page .rules-eyebrow::before {
-    content: "";
-    width: 34px;
-    height: 1px;
-    background: var(--rules-gold);
+.property-rules-page .rules-hero .rules-eyebrow {
+    color: #D8C5A2;
+    margin-bottom: 27px;
 }
 
 .property-rules-page .rules-hero h1 {
-    max-width: 920px;
-    margin: 0;
+    max-width: 850px;
+    margin-bottom: 28px;
+    color: white;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(48px, 6.2vw, 86px);
+    font-size: clamp(53px, 7vw, 91px);
     font-weight: 400;
-    line-height: 1.04;
+    line-height: 0.99;
     letter-spacing: -0.045em;
 }
 
+.property-rules-page .rules-hero h1 span {
+    display: block;
+    color: #D7E1D9;
+}
+
 .property-rules-page .rules-hero-description {
-    max-width: 610px;
-    margin-top: 28px;
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 16px;
+    max-width: 510px;
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
     line-height: 1.8;
 }
 
 .property-rules-page .rules-hero-link {
     display: inline-flex;
     align-items: center;
-    gap: 22px;
-    margin-top: 38px;
-    padding: 15px 21px;
-    border: 1px solid rgba(255, 255, 255, 0.42);
-    border-radius: 50px;
-    color: #fff;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-    transition: background 0.3s ease, border-color 0.3s ease;
+    gap: 23px;
+    padding-bottom: 9px;
+    color: white;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    transition: gap 0.25s ease;
 }
 
 .property-rules-page .rules-hero-link:hover {
-    background: rgba(255, 255, 255, 0.14);
-    border-color: #fff;
+    gap: 33px;
+}
+
+.property-rules-page .rules-hero-link span {
+    font-size: 17px;
 }
 
 .property-rules-page .rules-hero-index {
     position: absolute;
-    right: 0;
-    bottom: 105px;
-    color: rgba(255, 255, 255, 0.55);
-    font-family: Georgia, serif;
-    font-size: 15px;
-    letter-spacing: 0.12em;
+    right: 50px;
+    bottom: 38px;
+    z-index: 2;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 9px;
+    letter-spacing: 0.16em;
 }
 
-/* =========================================================
-   COMMON CONTAINER
-   ========================================================= */
-
-.property-rules-page .rules-container {
-    width: min(100% - 100px, 1320px);
-    margin: 0 auto;
+.property-rules-page .rules-hero-index span {
+    margin: 0 8px;
+    color: var(--rules-gold);
 }
 
-/* =========================================================
-   INTRO
-   ========================================================= */
+
+/* -------------------------
+   04. INTRODUCTION
+------------------------- */
 
 .property-rules-page .rules-intro {
-    padding: 115px 0 95px;
+    padding: 115px 0 120px;
 }
 
 .property-rules-page .rules-intro-label {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 25px;
-    color: var(--rules-green-light);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.19em;
-    text-transform: uppercase;
-}
-
-.property-rules-page .rules-intro-label::before {
-    content: "";
-    width: 28px;
-    height: 1px;
-    background: var(--rules-gold);
-}
-
-.property-rules-page .rules-index {
-    color: var(--rules-gold);
-    font-family: Georgia, serif;
-    font-size: 14px;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid var(--rules-border);
 }
 
 .property-rules-page .rules-intro-grid {
     display: grid;
-    grid-template-columns: 1fr 0.75fr;
+    grid-template-columns: 1fr 0.8fr;
     gap: 100px;
     align-items: start;
 }
 
-.property-rules-page .rules-intro-heading {
-    max-width: 650px;
+.property-rules-page .rules-intro-heading h2 {
+    max-width: 620px;
     margin: 0;
+    color: var(--rules-green);
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(38px, 4.4vw, 61px);
+    font-size: clamp(42px, 5vw, 65px);
     font-weight: 400;
-    line-height: 1.12;
-    letter-spacing: -0.035em;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
 }
 
-.property-rules-page .rules-intro-text {
-    padding-top: 8px;
-    color: #59665F;
-    font-size: 15px;
+.property-rules-page .rules-intro-heading h2 span {
+    display: block;
+    color: var(--rules-green-light);
+}
+
+.property-rules-page .rules-intro-text > p {
+    margin-bottom: 20px;
+    font-size: 14px;
     line-height: 1.9;
 }
 
-.property-rules-page .rules-intro-text p {
-    margin: 0 0 17px;
-}
-
 .property-rules-page .rules-disclaimer {
-    display: flex;
-    gap: 18px;
-    margin-top: 55px;
-    padding: 24px 28px;
-    border: 1px solid var(--rules-border);
-    border-radius: 14px;
-    background: rgba(229, 235, 230, 0.55);
+    margin-top: 35px;
+    padding: 25px 27px;
+    background: #E9EEE9;
+    border-left: 3px solid var(--rules-gold);
 }
 
-.property-rules-page .rules-disclaimer::before {
-    content: "i";
-    flex: 0 0 27px;
-    width: 27px;
-    height: 27px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--rules-green);
-    color: #fff;
-    font-family: Georgia, serif;
-    font-size: 16px;
+.property-rules-page .rules-disclaimer > span {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--rules-green);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.17em;
 }
 
 .property-rules-page .rules-disclaimer p {
     margin: 0;
-    color: #59665F;
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.8;
 }
 
-/* =========================================================
-   ARTICLE LAYOUT
-   ========================================================= */
+
+/* -------------------------
+   05. ARTICLE LAYOUT
+------------------------- */
 
 .property-rules-page .rules-article {
-    padding: 35px 0 120px;
+    padding: 100px 0 130px;
+    background: #EEF1ED;
 }
 
 .property-rules-page .rules-article-layout {
     display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    gap: 90px;
+    grid-template-columns: 255px minmax(0, 1fr);
     align-items: start;
+    gap: 95px;
 }
-
-/* =========================================================
-   SIDEBAR / TABLE OF CONTENTS
-   ========================================================= */
 
 .property-rules-page .rules-sidebar {
     position: relative;
+    min-width: 0;
 }
 
 .property-rules-page .rules-sidebar-inner {
     position: sticky;
     top: 35px;
-    padding: 27px 23px;
-    border: 1px solid var(--rules-border);
-    border-radius: 15px;
-    background: rgba(229, 235, 230, 0.55);
 }
 
 .property-rules-page .rules-sidebar-title {
-    margin: 0 0 23px;
+    display: block;
+    padding-bottom: 22px;
+    margin-bottom: 18px;
     color: var(--rules-green);
-    font-size: 11px;
+    border-bottom: 1px solid var(--rules-border);
+    font-size: 10px;
     font-weight: 700;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
+    letter-spacing: 0.18em;
 }
 
 .property-rules-page .rules-toc {
@@ -318,520 +400,570 @@
 }
 
 .property-rules-page .rules-toc a {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 12px 0;
-    border-bottom: 1px solid rgba(30, 70, 56, 0.1);
-    color: #66736B;
-    font-size: 12px;
-    line-height: 1.55;
-    transition: color 0.25s ease;
-}
-
-.property-rules-page .rules-toc a:last-child {
-    border-bottom: none;
+    display: block;
+    padding: 10px 0;
+    color: #68756E;
+    border-bottom: 1px solid rgba(30, 70, 56, 0.09);
+    font-size: 11px;
+    line-height: 1.5;
+    transition: color 0.2s ease, padding-left 0.2s ease;
 }
 
 .property-rules-page .rules-toc a:hover {
+    padding-left: 6px;
     color: var(--rules-green);
 }
 
-.property-rules-page .rules-toc a span {
-    flex: 0 0 20px;
-    color: var(--rules-gold);
-    font-family: Georgia, serif;
-    font-size: 12px;
-}
-
 .property-rules-page .rules-sidebar-note {
-    margin-top: 25px;
-    padding-top: 20px;
-    border-top: 1px solid var(--rules-border);
-    color: #7A857E;
-    font-size: 11px;
-    line-height: 1.7;
+    margin-top: 40px;
+    padding: 25px 22px;
+    background: var(--rules-green);
+    border-radius: 4px;
 }
 
-/* =========================================================
-   SECTIONS
-   ========================================================= */
+.property-rules-page .rules-sidebar-note > span {
+    display: block;
+    margin-bottom: 12px;
+    color: #D6C39F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.property-rules-page .rules-sidebar-note p {
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.property-rules-page .rules-sidebar-note a {
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+
+/* -------------------------
+   06. SECTIONS
+------------------------- */
 
 .property-rules-page .rules-sections {
     min-width: 0;
 }
 
 .property-rules-page .rules-section {
-    padding: 0 0 65px;
-    margin-bottom: 65px;
-    border-bottom: 1px solid var(--rules-border);
-    scroll-margin-top: 40px;
+    padding: 0 0 75px;
+    margin-bottom: 75px;
+    border-bottom: 1px solid #D5DDD6;
+    scroll-margin-top: 35px;
 }
 
 .property-rules-page .rules-section:last-child {
+    padding-bottom: 0;
     margin-bottom: 0;
+    border-bottom: 0;
 }
 
 .property-rules-page .rules-section-heading {
     display: flex;
     align-items: flex-start;
-    gap: 23px;
+    justify-content: space-between;
+    gap: 30px;
     margin-bottom: 30px;
-}
-
-.property-rules-page .rules-section-number {
-    flex: 0 0 48px;
-    width: 48px;
-    height: 48px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--rules-green);
-    color: #fff;
-    font-family: Georgia, serif;
-    font-size: 16px;
-}
-
-.property-rules-page .rules-section-heading h2 {
-    max-width: 760px;
-    margin: 0;
-    color: var(--rules-text);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(29px, 3vw, 42px);
-    font-weight: 400;
-    line-height: 1.18;
-    letter-spacing: -0.025em;
 }
 
 .property-rules-page .rules-section-label {
     display: block;
-    margin-bottom: 10px;
+    margin-bottom: 13px;
     color: var(--rules-green-light);
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: 0.17em;
-    text-transform: uppercase;
 }
 
-/* =========================================================
-   TEXT
-   ========================================================= */
-
-.property-rules-page .rules-section p {
-    margin: 0 0 19px;
-    color: #56635C;
-    font-size: 14px;
-    line-height: 1.95;
+.property-rules-page .rules-section-heading h2 {
+    max-width: 720px;
+    margin: 0;
+    color: var(--rules-text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(31px, 3.4vw, 45px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
 }
 
-.property-rules-page .rules-section strong {
+.property-rules-page .rules-section-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
     color: var(--rules-green);
-    font-weight: 650;
+    background: #DFE7E0;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-size: 18px;
 }
 
-.property-rules-page .rules-lead {
-    margin-bottom: 27px !important;
-    color: #34453B !important;
-    font-size: 17px !important;
-    line-height: 1.85 !important;
+.property-rules-page .rules-section > p {
+    max-width: 780px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.property-rules-page .rules-section .rules-lead {
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 24px;
+    line-height: 1.5;
 }
 
 .property-rules-page .rules-subheading {
-    margin: 34px 0 17px;
+    margin: 38px 0 17px;
     color: var(--rules-green);
     font-family: Georgia, serif;
-    font-size: 25px;
+    font-size: 23px;
     font-weight: 400;
+    line-height: 1.3;
 }
 
-/* =========================================================
-   LISTS
-   ========================================================= */
 
-.property-rules-page .rules-list {
-    display: flex;
-    flex-direction: column;
-    gap: 13px;
-    margin: 22px 0 27px;
-    padding: 0;
-    list-style: none;
-}
-
-.property-rules-page .rules-list li {
-    position: relative;
-    padding-left: 25px;
-    color: #56635C;
-    font-size: 14px;
-    line-height: 1.85;
-}
-
-.property-rules-page .rules-list li::before {
-    content: "";
-    position: absolute;
-    top: 10px;
-    left: 0;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--rules-gold);
-}
-
-.property-rules-page .rules-list-spaced {
-    gap: 19px;
-}
-
-/* =========================================================
-   INFO CARDS
-   ========================================================= */
+/* -------------------------
+   07. INFO CARDS
+------------------------- */
 
 .property-rules-page .rules-info-card {
-    margin: 28px 0;
-    padding: 28px 31px;
-    border: 1px solid var(--rules-border);
-    border-radius: 15px;
-    background:
-        linear-gradient(
-            135deg,
-            rgba(229, 235, 230, 0.95),
-            rgba(246, 247, 244, 0.8)
-        );
+    margin: 30px 0;
+    padding: 29px 32px;
+    background: #E3EAE4;
+    border-radius: 5px;
 }
 
 .property-rules-page .rules-info-label {
     display: block;
-    margin-bottom: 13px;
-    color: var(--rules-green-light);
-    font-size: 10px;
+    margin-bottom: 15px;
+    color: var(--rules-green);
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: 0.16em;
-    text-transform: uppercase;
 }
 
 .property-rules-page .rules-info-card p:last-child {
     margin-bottom: 0;
 }
 
-/* =========================================================
-   TAX ITEMS
-   ========================================================= */
-
-.property-rules-page .rules-tax-item {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 25px;
-    align-items: center;
-    padding: 22px 0;
-    border-bottom: 1px solid var(--rules-border);
+.property-rules-page .rules-info-card p {
+    font-size: 13px;
+    line-height: 1.85;
 }
 
-.property-rules-page .rules-tax-item:first-child {
-    border-top: 1px solid var(--rules-border);
+.property-rules-page .rules-list {
+    padding-left: 22px;
+    color: var(--rules-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.property-rules-page .rules-list li {
+    padding-left: 6px;
+    margin-bottom: 9px;
+}
+
+.property-rules-page .rules-list li::marker {
+    color: var(--rules-green-light);
+}
+
+.property-rules-page .rules-list-spaced li {
+    margin-bottom: 14px;
+}
+
+.property-rules-page .rules-highlight-text {
+    margin: 28px 0;
+    padding: 20px 25px;
+    color: var(--rules-green) !important;
+    background: rgba(197, 155, 95, 0.12);
+    border-left: 3px solid var(--rules-gold);
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+
+/* -------------------------
+   08. TAX ITEMS
+------------------------- */
+
+.property-rules-page .rules-tax-item {
+    padding: 26px 0;
+    border-bottom: 1px solid #D5DDD6;
+}
+
+.property-rules-page .rules-tax-item:last-of-type {
+    border-bottom: 0;
 }
 
 .property-rules-page .rules-tax-heading {
-    margin-bottom: 5px;
-    color: var(--rules-green);
-    font-family: Georgia, serif;
-    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 15px;
 }
 
-.property-rules-page .rules-tax-item p {
+.property-rules-page .rules-tax-heading h3 {
     margin: 0;
-    font-size: 12px;
-    line-height: 1.7;
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
 }
 
 .property-rules-page .rules-rate {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 65px;
+    padding: 7px 13px;
     color: var(--rules-green);
-    font-family: Georgia, serif;
-    font-size: 32px;
-    white-space: nowrap;
+    background: #DFE7E0;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
 }
 
-/* =========================================================
-   VAT CARDS
-   ========================================================= */
+.property-rules-page .rules-tax-item > p {
+    max-width: 780px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* -------------------------
+   09. VAT GRID
+------------------------- */
 
 .property-rules-page .rules-vat-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
+    gap: 14px;
     margin: 25px 0;
 }
 
 .property-rules-page .rules-vat-card {
-    min-height: 150px;
+    min-width: 0;
     padding: 25px;
-    border: 1px solid var(--rules-border);
-    border-radius: 14px;
-    background: #EDF1ED;
+    background: #E5EBE6;
+    border: 1px solid rgba(30, 70, 56, 0.06);
+    border-radius: 5px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.property-rules-page .rules-vat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(30, 70, 56, 0.07);
+}
+
+.property-rules-page .rules-vat-card > span {
+    display: block;
+    margin-bottom: 25px;
+    color: var(--rules-gold);
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.property-rules-page .rules-vat-card h4 {
+    margin-bottom: 13px;
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.3;
 }
 
 .property-rules-page .rules-vat-card strong {
     display: block;
     margin-bottom: 12px;
-    font-family: Georgia, serif;
-    font-size: 32px;
-    font-weight: 400;
+    color: var(--rules-green-light);
+    font-size: 13px;
 }
 
 .property-rules-page .rules-vat-card p {
-    margin: 0;
-    font-size: 12px;
-    line-height: 1.7;
+    margin-bottom: 0;
+    font-size: 11px;
+    line-height: 1.8;
 }
 
-/* =========================================================
-   HIGHLIGHT TEXT
-   ========================================================= */
 
-.property-rules-page .rules-highlight-text {
-    margin: 30px 0;
-    padding: 25px 28px;
-    border-left: 3px solid var(--rules-gold);
-    background: rgba(229, 235, 230, 0.65);
-    color: var(--rules-green);
-    font-family: Georgia, serif;
-    font-size: 21px;
-    line-height: 1.55;
-}
-
-/* =========================================================
-   AREA CARDS
-   ========================================================= */
+/* -------------------------
+   10. PROPERTY AREA
+------------------------- */
 
 .property-rules-page .rules-area-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 13px;
-    margin: 25px 0;
+    gap: 12px;
+    margin: 30px 0;
 }
 
 .property-rules-page .rules-area-card {
-    padding: 23px 19px;
-    border: 1px solid var(--rules-border);
-    border-radius: 13px;
-    background: #EDF1ED;
-}
-
-.property-rules-page .rules-area-card strong {
-    display: block;
-    margin-bottom: 8px;
-    color: var(--rules-green);
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    min-height: 135px;
+    justify-content: center;
+    padding: 22px;
+    background: #E2E9E3;
+    border-radius: 4px;
 }
 
 .property-rules-page .rules-area-card span {
-    color: #68746D;
-    font-size: 11px;
-    line-height: 1.6;
+    color: var(--rules-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
 }
 
-/* =========================================================
-   SURCHARGE
-   ========================================================= */
-
-.property-rules-page .rules-surcharge {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    margin: 25px 0;
-    padding: 23px 26px;
-    border-radius: 13px;
-    background: var(--rules-green);
-    color: #fff;
-}
-
-.property-rules-page .rules-surcharge-label {
-    max-width: 450px;
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-.property-rules-page .rules-surcharge strong {
-    color: #E3C49A;
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: 400;
-    white-space: nowrap;
-}
-
-/* =========================================================
-   EFFECTIVE DATE
-   ========================================================= */
-
-.property-rules-page .rules-effective-date {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    margin: 10px 0 25px;
-    padding: 10px 15px;
-    border: 1px solid rgba(197, 155, 95, 0.35);
-    border-radius: 50px;
-    color: #8A6A3E;
-    font-size: 11px;
-    font-weight: 600;
-}
-
-/* =========================================================
-   RATE BREAKDOWN
-   ========================================================= */
-
-.property-rules-page .rules-rate-breakdown {
-    margin: 25px 0;
-    padding: 25px 27px;
-    border: 1px solid var(--rules-border);
-    border-radius: 14px;
-    background: #EDF1ED;
-}
-
-.property-rules-page .rules-rate-breakdown > div {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 13px 0;
-    border-bottom: 1px solid var(--rules-border);
-    color: #5E6A62;
-    font-size: 13px;
-}
-
-.property-rules-page .rules-rate-breakdown > div:last-child {
-    border-bottom: none;
-}
-
-.property-rules-page .rules-rate-breakdown strong {
-    color: var(--rules-green);
-    font-size: 15px;
-    white-space: nowrap;
-}
-
-.property-rules-page .rules-total-rate {
-    margin-top: 12px;
-    padding-top: 20px !important;
-    border-top: 1px solid rgba(30, 70, 56, 0.25);
-}
-
-.property-rules-page .rules-total-rate strong {
-    color: var(--rules-green);
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: 400;
-}
-
-/* =========================================================
-   SALE RATES
-   ========================================================= */
-
-.property-rules-page .rules-sale-rates {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-    margin: 25px 0;
-}
-
-.property-rules-page .rules-sale-rates > div {
-    padding: 25px;
-    border: 1px solid var(--rules-border);
-    border-radius: 14px;
-    background: #EDF1ED;
-}
-
-.property-rules-page .rules-sale-rates span {
-    display: block;
-    margin-bottom: 12px;
-    color: #69766E;
-    font-size: 11px;
-    line-height: 1.6;
-}
-
-.property-rules-page .rules-sale-rates strong {
+.property-rules-page .rules-area-card strong {
     color: var(--rules-green);
     font-family: Georgia, serif;
     font-size: 34px;
     font-weight: 400;
 }
 
-.property-rules-page .rules-sale-total {
-    margin-top: 12px;
+
+/* -------------------------
+   11. SURCHARGE
+------------------------- */
+
+.property-rules-page .rules-surcharge {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 12px 25px;
+    margin: 30px 0;
+    padding: 30px;
+    background: #E3EAE4;
+    border-radius: 5px;
+}
+
+.property-rules-page .rules-surcharge-label {
+    grid-column: 1;
+    color: var(--rules-green-light);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.property-rules-page .rules-surcharge > strong {
+    grid-column: 2;
+    grid-row: 1 / 3;
     color: var(--rules-green);
     font-family: Georgia, serif;
-    font-size: 24px;
+    font-size: 35px;
+    font-weight: 400;
 }
 
-/* =========================================================
-   HIGHLIGHT PANEL
-   ========================================================= */
+.property-rules-page .rules-surcharge > p,
+.property-rules-page .rules-surcharge > ul {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.property-rules-page .rules-surcharge > p {
+    font-size: 12px;
+}
+
+.property-rules-page .rules-surcharge .rules-list {
+    margin-top: 0;
+}
+
+
+/* -------------------------
+   12. RENTAL TAX
+------------------------- */
+
+.property-rules-page .rules-effective-date {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 20px;
+    width: 100%;
+    max-width: 570px;
+    margin: 30px 0 20px;
+    padding: 22px 25px;
+    background: #E1E9E2;
+    border-radius: 4px;
+}
+
+.property-rules-page .rules-effective-date > span {
+    color: var(--rules-green-light);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.property-rules-page .rules-effective-date > strong {
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.property-rules-page .rules-effective-date p {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 11px;
+}
+
+.property-rules-page .rules-rate-breakdown {
+    max-width: 570px;
+    margin-bottom: 30px;
+    padding: 0 25px;
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 4px;
+}
+
+.property-rules-page .rules-rate-breakdown > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rules-border);
+}
+
+.property-rules-page .rules-rate-breakdown span {
+    color: var(--rules-muted);
+    font-size: 12px;
+}
+
+.property-rules-page .rules-rate-breakdown strong {
+    color: var(--rules-green);
+    font-size: 17px;
+}
+
+.property-rules-page .rules-rate-breakdown .rules-total-rate {
+    border-bottom: 0;
+}
+
+.property-rules-page .rules-rate-breakdown .rules-total-rate span {
+    color: var(--rules-green);
+    font-weight: 700;
+}
+
+.property-rules-page .rules-rate-breakdown .rules-total-rate strong {
+    font-size: 22px;
+}
+
+
+/* -------------------------
+   13. SALE TAX
+------------------------- */
+
+.property-rules-page .rules-sale-rates {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    max-width: 700px;
+    margin: 30px 0;
+}
+
+.property-rules-page .rules-sale-rates > div {
+    padding: 23px 25px;
+    background: #E3EAE4;
+    border-radius: 4px;
+}
+
+.property-rules-page .rules-sale-rates > div > span {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--rules-muted);
+    font-size: 11px;
+}
+
+.property-rules-page .rules-sale-rates > div > strong {
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.property-rules-page .rules-sale-rates > .rules-sale-total {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 21px 25px;
+    background: var(--rules-green);
+}
+
+.property-rules-page .rules-sale-rates > .rules-sale-total > span {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.property-rules-page .rules-sale-rates > .rules-sale-total > strong {
+    color: white;
+    font-size: 30px;
+}
+
+
+/* -------------------------
+   14. HIGHLIGHT PANEL
+------------------------- */
 
 .property-rules-page .rules-highlight-panel {
-    position: relative;
     margin: 30px 0;
-    padding: 30px 33px;
-    overflow: hidden;
-    border-radius: 15px;
-    background: linear-gradient(125deg, #1E4638, #315E4B);
-    color: #fff;
+    padding: 28px 30px;
+    background: var(--rules-green);
+    border-radius: 5px;
 }
 
-.property-rules-page .rules-highlight-panel::after {
-    content: "";
-    position: absolute;
-    top: -90px;
-    right: -65px;
-    width: 230px;
-    height: 230px;
-    border: 1px solid rgba(255, 255, 255, 0.13);
-    border-radius: 44% 56% 62% 38%;
-    transform: rotate(25deg);
+.property-rules-page .rules-highlight-panel > span {
+    display: block;
+    margin-bottom: 12px;
+    color: #D7C29A;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
 }
 
 .property-rules-page .rules-highlight-panel p {
-    position: relative;
-    z-index: 1;
+    margin: 0;
     color: rgba(255, 255, 255, 0.85);
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
 }
 
-.property-rules-page .rules-highlight-panel strong {
-    color: #E3C49A;
-}
 
-/* =========================================================
-   DOCUMENT LIST
-   ========================================================= */
+/* -------------------------
+   15. DOCUMENT LIST
+------------------------- */
 
 .property-rules-page .rules-document-list {
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
-    margin: 25px 0;
+    margin: 30px 0;
+    border-top: 1px solid var(--rules-border);
 }
 
 .property-rules-page .rules-document-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 18px 20px;
-    border: 1px solid var(--rules-border);
-    border-radius: 12px;
-    background: rgba(229, 235, 230, 0.45);
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    padding: 19px 0;
+    border-bottom: 1px solid var(--rules-border);
 }
 
-.property-rules-page .rules-document-item::before {
-    content: "↗";
-    flex: 0 0 27px;
-    width: 27px;
-    height: 27px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--rules-green);
-    color: #fff;
-    font-size: 12px;
+.property-rules-page .rules-document-item > span {
+    color: var(--rules-gold);
+    font-family: Georgia, serif;
+    font-size: 18px;
 }
 
 .property-rules-page .rules-document-item p {
@@ -839,130 +971,246 @@
     font-size: 13px;
 }
 
-/* =========================================================
-   CHECK LIST
-   ========================================================= */
+
+/* -------------------------
+   16. CHECKLIST
+------------------------- */
 
 .property-rules-page .rules-check-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    margin: 25px 0;
+    gap: 0 30px;
+    margin: 30px 0;
+    padding: 10px 28px;
+    background: #E4EAE5;
+    border-radius: 5px;
 }
 
 .property-rules-page .rules-check-list > div {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 17px;
-    border: 1px solid var(--rules-border);
-    border-radius: 11px;
-    background: rgba(229, 235, 230, 0.5);
-    color: #56635C;
+    position: relative;
+    padding: 17px 0 17px 25px;
+    color: var(--rules-muted);
+    border-bottom: 1px solid rgba(30, 70, 56, 0.1);
     font-size: 12px;
-    line-height: 1.7;
-}
-
-.property-rules-page .rules-check-list > div::before {
-    content: "✓";
-    flex: 0 0 21px;
-    width: 21px;
-    height: 21px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--rules-green);
-    color: #fff;
-    font-size: 11px;
-}
-
-/* =========================================================
-   PROFESSIONAL NOTE
-   ========================================================= */
-
-.property-rules-page .rules-professional-note {
-    margin: 30px 0 0;
-    padding: 24px 27px;
-    border: 1px solid rgba(197, 155, 95, 0.35);
-    border-radius: 13px;
-    background: rgba(197, 155, 95, 0.08);
-}
-
-.property-rules-page .rules-professional-note p {
-    margin: 0;
-    color: #6B6253;
-    font-size: 13px;
     line-height: 1.8;
 }
 
-/* =========================================================
-   SUMMARY
-   ========================================================= */
+.property-rules-page .rules-check-list > div::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    background: var(--rules-green-light);
+    border-radius: 50%;
+}
+
+.property-rules-page .rules-professional-note {
+    margin-top: 35px;
+    padding: 30px;
+    background: #F6F7F4;
+    border: 1px solid var(--rules-border);
+    border-radius: 5px;
+}
+
+.property-rules-page .rules-professional-note > span {
+    display: block;
+    margin-bottom: 15px;
+    color: var(--rules-green);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.property-rules-page .rules-professional-note p {
+    margin-bottom: 13px;
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+.property-rules-page .rules-professional-note p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* -------------------------
+   17. SUMMARY
+------------------------- */
 
 .property-rules-page .rules-summary {
-    margin-top: 70px;
-    padding: 45px;
-    border-radius: 18px;
-    background: #E8EEE9;
+    padding: 115px 0 125px;
+    background: var(--rules-bg);
 }
 
 .property-rules-page .rules-summary-heading {
     max-width: 650px;
-    margin: 0 0 30px;
+    margin-bottom: 55px;
+}
+
+.property-rules-page .rules-summary-heading h2 {
+    margin: 18px 0;
     color: var(--rules-green);
     font-family: Georgia, serif;
-    font-size: clamp(30px, 3.5vw, 43px);
+    font-size: clamp(42px, 5vw, 62px);
     font-weight: 400;
-    line-height: 1.2;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+}
+
+.property-rules-page .rules-summary-heading h2 span {
+    display: block;
+    color: var(--rules-green-light);
+}
+
+.property-rules-page .rules-summary-heading > p {
+    max-width: 480px;
+    font-size: 13px;
 }
 
 .property-rules-page .rules-summary-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 35px;
+    gap: 0 55px;
 }
 
 .property-rules-page .rules-summary-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 15px;
-    padding: 19px 0;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 20px;
+    padding: 28px 0;
     border-top: 1px solid var(--rules-border);
 }
 
 .property-rules-page .rules-summary-number {
-    flex: 0 0 27px;
     color: var(--rules-gold);
     font-family: Georgia, serif;
-    font-size: 15px;
+    font-size: 20px;
+}
+
+.property-rules-page .rules-summary-item h3 {
+    margin-bottom: 10px;
+    color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 400;
 }
 
 .property-rules-page .rules-summary-item p {
     margin: 0;
-    color: #56635C;
-    font-size: 13px;
-    line-height: 1.75;
+    font-size: 12px;
+    line-height: 1.85;
 }
 
-/* =========================================================
-   CONCLUSION
-   ========================================================= */
+
+/* -------------------------
+   18. CONCLUSION
+------------------------- */
 
 .property-rules-page .rules-conclusion {
-    padding: 100px 0 110px;
+    padding: 105px 0 90px;
+    background: #E7ECE7;
 }
 
 .property-rules-page .rules-conclusion-grid {
     display: grid;
-    grid-template-columns: 0.8fr 1fr;
+    grid-template-columns: 0.9fr 1fr;
     gap: 100px;
     align-items: start;
 }
 
-.property-rules-page .rules-conclusion-heading {
-    margin: 0;
+.property-rules-page .rules-conclusion-heading h2 {
+    margin-top: 20px;
     color: var(--rules-green);
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 4.8vw, 59px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+}
+
+.property-rules-page .rules-conclusion-heading h2 span {
+    display: block;
+    color: var(--rules-green-light);
+}
+
+.property-rules-page .rules-conclusion-text p {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.95;
+}
+
+.property-rules-page .rules-final-disclaimer {
+    margin-top: 75px;
+    padding-top: 28px;
+    border-top: 1px solid #CAD5CC;
+}
+
+.property-rules-page .rules-final-disclaimer > span {
+    display: block;
+    margin-bottom: 15px;
+    color: var(--rules-green);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.property-rules-page .rules-final-disclaimer p {
+    max-width: 900px;
+    margin-bottom: 10px;
+    font-size: 11px;
+    line-height: 1.85;
+}
+
+
+/* -------------------------
+   19. CTA
+------------------------- */
+
+.property-rules-page .rules-cta {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 90px max(50px, calc((100% - 1240px) / 2));
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 85% 10%,
+            rgba(95, 131, 111, 0.35),
+            transparent 45%
+        ),
+        linear-gradient(120deg, #183C2F, #264D3E);
+}
+
+.property-rules-page .rules-cta::after {
+    content: "";
+    position: absolute;
+    right: -110px;
+    bottom: -250px;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 44% 56% 65% 35%;
+    transform: rotate(-30deg);
+    pointer-events: none;
+}
+
+.property-rules-page .rules-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+}
+
+.property-rules-page .rules-cta .rules-eyebrow {
+    margin-bottom: 20px;
+    color: #D8C49E;
+}
+
+.property-rules-page .rules-cta h2 {
+    margin-bottom: 20px;
+    color: white;
     font-family: Georgia, serif;
     font-size: clamp(38px, 4.5vw, 58px);
     font-weight: 400;
@@ -970,644 +1218,165 @@
     letter-spacing: -0.035em;
 }
 
-.property-rules-page .rules-conclusion-text p {
-    margin: 0 0 20px;
-    color: #59665F;
-    font-size: 14px;
-    line-height: 1.9;
+.property-rules-page .rules-cta h2 span {
+    display: block;
+    color: #C7D8CA;
 }
 
-.property-rules-page .rules-final-disclaimer {
-    margin-top: 35px;
-    padding-top: 22px;
-    border-top: 1px solid var(--rules-border);
-    color: #818B84;
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-/* =========================================================
-   CTA
-   ========================================================= */
-
-.property-rules-page .rules-cta {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    width: min(100% - 100px, 1320px);
-    margin: 0 auto 100px;
-    padding: 55px 60px;
-    overflow: hidden;
-    border-radius: 19px;
-    background:
-        radial-gradient(
-            ellipse at 90% 10%,
-            rgba(125, 157, 139, 0.35),
-            transparent 38%
-        ),
-        linear-gradient(115deg, #1E4638, #284F3F);
-    color: #fff;
-}
-
-.property-rules-page .rules-cta::after {
-    content: "";
-    position: absolute;
-    right: 170px;
-    bottom: -190px;
-    width: 350px;
-    height: 350px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 42% 58% 55% 45%;
-    transform: rotate(30deg);
-}
-
-.property-rules-page .rules-cta-content {
-    position: relative;
-    z-index: 1;
-    max-width: 650px;
-}
-
-.property-rules-page .rules-cta h2 {
-    margin: 0 0 15px;
-    font-family: Georgia, serif;
-    font-size: clamp(32px, 4vw, 48px);
-    font-weight: 400;
-    line-height: 1.15;
-}
-
-.property-rules-page .rules-cta p {
-    max-width: 530px;
+.property-rules-page .rules-cta-content > p {
+    max-width: 510px;
     margin: 0;
-    color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.7);
     font-size: 13px;
-    line-height: 1.8;
+    line-height: 1.9;
 }
 
 .property-rules-page .rules-cta-link {
     position: relative;
     z-index: 2;
-    flex: 0 0 auto;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 25px;
-    padding: 17px 23px;
-    border-radius: 50px;
-    background: #F6F7F4;
+    min-width: 240px;
+    padding: 18px 25px;
     color: var(--rules-green);
-    font-size: 10px;
+    background: #F2F3ED;
+    border-radius: 50px;
+    font-size: 9px;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    transition: background 0.3s ease, transform 0.3s ease;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    transition: transform 0.25s ease, background 0.25s ease;
 }
 
 .property-rules-page .rules-cta-link:hover {
-    background: #E3C49A;
     transform: translateY(-3px);
+    background: white;
 }
 
-/* =========================================================
-   FOOTER
-   ========================================================= */
+.property-rules-page .rules-cta-link span {
+    font-size: 16px;
+}
+
+
+/* -------------------------
+   20. FOOTER
+------------------------- */
 
 .property-rules-page .site-footer {
-    margin-top: 0;
-}
-
-/* =========================================================
-   RESPONSIVE — TABLETS
-   ========================================================= */
-
-@media (max-width: 1100px) {
-    .property-rules-page .rules-container,
-    .property-rules-page .rules-cta {
-        width: min(100% - 60px, 1320px);
-    }
-
-    .property-rules-page .rules-hero-content {
-        width: calc(100% - 60px);
-    }
-
-    .property-rules-page .rules-article-layout {
-        grid-template-columns: 220px minmax(0, 1fr);
-        gap: 45px;
-    }
-
-    .property-rules-page .rules-intro-grid,
-    .property-rules-page .rules-conclusion-grid {
-        gap: 55px;
-    }
-
-    .property-rules-page .rules-cta {
-        padding: 45px;
-    }
-}
-
-@media (max-width: 800px) {
-    .property-rules-page .rules-hero {
-        min-height: 570px;
-    }
-
-    .property-rules-page .rules-hero-content {
-        padding: 100px 0 75px;
-    }
-
-    .property-rules-page .rules-hero-index {
-        bottom: 75px;
-    }
-
-    .property-rules-page .rules-intro {
-        padding: 80px 0 65px;
-    }
-
-    .property-rules-page .rules-intro-grid,
-    .property-rules-page .rules-conclusion-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .property-rules-page .rules-article-layout {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .property-rules-page .rules-sidebar-inner {
-        position: relative;
-        top: auto;
-    }
-
-    .property-rules-page .rules-toc {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 25px;
-    }
-
-    .property-rules-page .rules-sidebar-note {
-        display: none;
-    }
-
-    .property-rules-page .rules-article {
-        padding-bottom: 80px;
-    }
-
-    .property-rules-page .rules-section {
-        margin-bottom: 50px;
-        padding-bottom: 50px;
-    }
-
-    .property-rules-page .rules-summary {
-        padding: 35px;
-    }
-
-    .property-rules-page .rules-cta {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 30px;
-        margin-bottom: 75px;
-    }
-}
-
-/* =========================================================
-   RESPONSIVE — MOBILE
-   ========================================================= */
-
-@media (max-width: 600px) {
-    .property-rules-page .header-container {
-        width: calc(100% - 36px);
-    }
-
-    .property-rules-page .rules-container,
-    .property-rules-page .rules-cta {
-        width: calc(100% - 36px);
-    }
-
-    .property-rules-page .rules-hero {
-        min-height: 560px;
-    }
-
-    .property-rules-page .rules-hero-content {
-        width: calc(100% - 40px);
-        padding: 85px 0 65px;
-    }
-
-    .property-rules-page .rules-hero-overlay {
-        background:
-            linear-gradient(
-                90deg,
-                rgba(12, 30, 23, 0.82),
-                rgba(12, 30, 23, 0.42)
-            ),
-            linear-gradient(
-                0deg,
-                rgba(10, 25, 19, 0.55),
-                transparent 70%
-            );
-    }
-
-    .property-rules-page .rules-eyebrow {
-        margin-bottom: 22px;
-        font-size: 9px;
-    }
-
-    .property-rules-page .rules-hero h1 {
-        font-size: clamp(42px, 11vw, 58px);
-    }
-
-    .property-rules-page .rules-hero-description {
-        margin-top: 22px;
-        font-size: 13px;
-        line-height: 1.75;
-    }
-
-    .property-rules-page .rules-hero-link {
-        margin-top: 27px;
-        padding: 13px 17px;
-        font-size: 9px;
-    }
-
-    .property-rules-page .rules-hero-index {
-        display: none;
-    }
-
-    .property-rules-page .rules-intro {
-        padding: 65px 0 55px;
-    }
-
-    .property-rules-page .rules-intro-heading {
-        font-size: 39px;
-    }
-
-    .property-rules-page .rules-intro-text {
-        font-size: 13px;
-    }
-
-    .property-rules-page .rules-disclaimer {
-        gap: 13px;
-        margin-top: 30px;
-        padding: 19px;
-    }
-
-    .property-rules-page .rules-disclaimer p {
-        font-size: 11px;
-    }
-
-    .property-rules-page .rules-article {
-        padding-top: 10px;
-    }
-
-    .property-rules-page .rules-sidebar-inner {
-        padding: 22px 19px;
-    }
-
-    .property-rules-page .rules-toc {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-toc a {
-        padding: 10px 0;
-        font-size: 11px;
-    }
-
-    .property-rules-page .rules-section-heading {
-        gap: 14px;
-        margin-bottom: 23px;
-    }
-
-    .property-rules-page .rules-section-number {
-        flex-basis: 39px;
-        width: 39px;
-        height: 39px;
-        font-size: 13px;
-    }
-
-    .property-rules-page .rules-section-heading h2 {
-        font-size: 29px;
-    }
-
-    .property-rules-page .rules-section-label {
-        font-size: 9px;
-    }
-
-    .property-rules-page .rules-section p,
-    .property-rules-page .rules-list li {
-        font-size: 12px;
-        line-height: 1.85;
-    }
-
-    .property-rules-page .rules-lead {
-        font-size: 14px !important;
-    }
-
-    .property-rules-page .rules-info-card {
-        padding: 22px 19px;
-    }
-
-    .property-rules-page .rules-tax-item {
-        gap: 12px;
-        padding: 18px 0;
-    }
-
-    .property-rules-page .rules-tax-heading {
-        font-size: 16px;
-    }
-
-    .property-rules-page .rules-rate {
-        font-size: 25px;
-    }
-
-    .property-rules-page .rules-vat-grid,
-    .property-rules-page .rules-sale-rates {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-vat-card {
-        min-height: auto;
-    }
-
-    .property-rules-page .rules-area-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-area-card {
-        padding: 19px;
-    }
-
-    .property-rules-page .rules-surcharge {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 13px;
-        padding: 21px;
-    }
-
-    .property-rules-page .rules-rate-breakdown {
-        padding: 19px;
-    }
-
-    .property-rules-page .rules-rate-breakdown > div {
-        font-size: 11px;
-    }
-
-    .property-rules-page .rules-rate-breakdown strong {
-        font-size: 13px;
-    }
-
-    .property-rules-page .rules-total-rate strong {
-        font-size: 21px;
-    }
-
-    .property-rules-page .rules-highlight-text {
-        padding: 20px;
-        font-size: 18px;
-    }
-
-    .property-rules-page .rules-document-item {
-        padding: 15px;
-    }
-
-    .property-rules-page .rules-check-list {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-summary {
-        margin-top: 45px;
-        padding: 25px 20px;
-    }
-
-    .property-rules-page .rules-summary-heading {
-        font-size: 32px;
-    }
-
-    .property-rules-page .rules-summary-list {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-conclusion {
-        padding: 70px 0;
-    }
-
-    .property-rules-page .rules-conclusion-heading {
-        font-size: 40px;
-    }
-
-    .property-rules-page .rules-cta {
-        padding: 33px 24px;
-        border-radius: 15px;
-        margin-bottom: 55px;
-    }
-
-    .property-rules-page .rules-cta h2 {
-        font-size: 34px;
-    }
-
-    .property-rules-page .rules-cta p {
-        font-size: 12px;
-    }
-
-    .property-rules-page .rules-cta-link {
-        padding: 15px 18px;
-        font-size: 9px;
-    }
-}
-
-/* =========================================================
-   SMALL MOBILE
-   ========================================================= */
-
-@media (max-width: 380px) {
-    .property-rules-page .rules-hero h1 {
-        font-size: 39px;
-    }
-
-    .property-rules-page .rules-section-heading h2 {
-        font-size: 26px;
-    }
-
-    .property-rules-page .rules-tax-item {
-        grid-template-columns: 1fr;
-    }
-
-    .property-rules-page .rules-rate {
-        font-size: 26px;
-    }
-}
-
-
-/* =========================================================
-   COMPLETE PAGE ISOLATION
-   ========================================================= */
-
-.property-rules-page {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    min-height: 100vh;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    line-height: 1.5;
-    background: #F6F7F4;
-    color: #141D1A;
-}
-
-.property-rules-page,
-.property-rules-page * {
-    box-sizing: border-box;
-}
-
-.property-rules-page h1,
-.property-rules-page h2,
-.property-rules-page h3,
-.property-rules-page h4,
-.property-rules-page p,
-.property-rules-page ul,
-.property-rules-page ol {
-    margin-top: 0;
-}
-
-.property-rules-page button,
-.property-rules-page input,
-.property-rules-page textarea {
-    font: inherit;
-}
-
-.property-rules-page a {
-    text-decoration: none;
-}
-
-.property-rules-page .site-header {
-    position: relative;
-    z-index: 50;
-    width: 100%;
-    height: auto;
-    min-height: 82px;
-    margin: 0;
-    padding: 0;
-    background: #F6F7F4;
-    border-bottom: 1px solid rgba(30, 70, 56, 0.12);
-    box-shadow: none;
-}
-
-.property-rules-page .header-container {
-    width: calc(100% - 80px);
-    max-width: 1440px;
-    min-height: 82px;
-    margin: 0 auto;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-}
-
-.property-rules-page .logo {
-    display: inline-flex;
-    align-items: center;
-    flex-shrink: 0;
-    color: #1E4638;
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: 400;
-    letter-spacing: 0.08em;
-}
-
-.property-rules-page .main-navigation {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-}
-
-.property-rules-page .main-navigation a {
-    color: #26372F;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    transition: color 0.25s ease;
-}
-
-.property-rules-page .main-navigation a:hover {
-    color: #4D7C6B;
-}
-
-.property-rules-page .header-consultation {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    flex-shrink: 0;
-    padding: 13px 20px;
-    border: 0;
-    border-radius: 50px;
-    background: #1E4638;
-    color: #fff;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    transition: background 0.25s ease;
-}
-
-.property-rules-page .header-consultation:hover {
-    background: #4D7C6B;
-}
-
-.property-rules-page .site-footer {
-    width: 100%;
-    margin: 0;
     padding: 65px 0 25px;
-    background: #1E4638;
-    color: #fff;
+    background: #142D23;
 }
 
 .property-rules-page .footer-container {
-    width: calc(100% - 80px);
-    max-width: 1440px;
+    width: min(1240px, calc(100% - 100px));
     margin: 0 auto;
 }
 
 .property-rules-page .footer-brand {
-    color: #fff;
+    display: inline-flex;
+    flex-direction: column;
+    margin-bottom: 35px;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 0.06em;
+    line-height: 1;
 }
 
-.property-rules-page .footer-brand p {
-    max-width: 360px;
-    color: rgba(255,255,255,0.68);
-    font-size: 12px;
-    line-height: 1.8;
+.property-rules-page .footer-brand span {
+    margin-top: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.28em;
 }
 
 .property-rules-page .footer-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 18px 35px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
 }
 
 .property-rules-page .footer-links a {
-    color: rgba(255,255,255,0.8);
+    color: rgba(255, 255, 255, 0.7);
     font-size: 11px;
     transition: color 0.2s ease;
 }
 
 .property-rules-page .footer-links a:hover {
-    color: #E3C49A;
+    color: white;
 }
 
 .property-rules-page .footer-copyright {
-    margin-top: 35px;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255,255,255,0.17);
-    color: rgba(255,255,255,0.55);
-    font-size: 10px;
+    margin: 23px 0 0;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 9px;
+    letter-spacing: 0.08em;
 }
 
-/* Mobile header and footer */
+
+/* -------------------------
+   21. TABLET
+------------------------- */
+
+@media (max-width: 1050px) {
+
+    .property-rules-page .header-container {
+        width: calc(100% - 60px);
+        gap: 20px;
+    }
+
+    .property-rules-page .main-navigation {
+        gap: 15px;
+    }
+
+    .property-rules-page .main-navigation a {
+        font-size: 10px;
+    }
+
+    .property-rules-page .rules-container {
+        width: calc(100% - 70px);
+    }
+
+    .property-rules-page .rules-article-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+        gap: 45px;
+    }
+
+    .property-rules-page .rules-intro-grid {
+        gap: 55px;
+    }
+
+    .property-rules-page .rules-conclusion-grid {
+        gap: 55px;
+    }
+
+    .property-rules-page .rules-cta {
+        padding-right: 35px;
+        padding-left: 35px;
+    }
+
+    .property-rules-page .footer-container {
+        width: calc(100% - 70px);
+    }
+}
+
+
+/* -------------------------
+   22. MOBILE NAVIGATION
+------------------------- */
 
 @media (max-width: 800px) {
+
     .property-rules-page .header-container {
+        min-height: auto;
         width: calc(100% - 40px);
         flex-wrap: wrap;
-        padding: 18px 0;
+        padding: 20px 0;
+        gap: 20px;
     }
 
     .property-rules-page .main-navigation {
@@ -1615,37 +1384,363 @@
         width: 100%;
         justify-content: flex-start;
         flex-wrap: wrap;
-        gap: 15px 22px;
-    }
-
-    .property-rules-page .footer-container {
-        width: calc(100% - 40px);
-    }
-}
-
-@media (max-width: 480px) {
-    .property-rules-page .header-container {
-        gap: 15px;
-    }
-
-    .property-rules-page .logo {
-        font-size: 21px;
+        gap: 13px 22px;
     }
 
     .property-rules-page .header-consultation {
-        padding: 11px 14px;
-        font-size: 9px;
+        min-height: 40px;
+        padding: 0 17px;
+    }
+
+    .property-rules-page .rules-container {
+        width: calc(100% - 50px);
+    }
+
+    .property-rules-page .rules-hero {
+        min-height: 590px;
+    }
+
+    .property-rules-page .rules-hero-content {
+        width: calc(100% - 60px);
+        padding: 85px 0 100px;
+    }
+
+    .property-rules-page .rules-hero h1 {
+        font-size: clamp(48px, 9vw, 70px);
+    }
+
+    .property-rules-page .rules-intro {
+        padding: 80px 0;
+    }
+
+    .property-rules-page .rules-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .property-rules-page .rules-article {
+        padding: 75px 0;
+    }
+
+    .property-rules-page .rules-article-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .property-rules-page .rules-sidebar-inner {
+        position: static;
+    }
+
+    .property-rules-page .rules-toc {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 25px;
+    }
+
+    .property-rules-page .rules-sidebar-note {
+        margin-top: 25px;
+    }
+
+    .property-rules-page .rules-summary {
+        padding: 80px 0;
+    }
+
+    .property-rules-page .rules-conclusion {
+        padding: 80px 0;
+    }
+
+    .property-rules-page .rules-conclusion-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .property-rules-page .rules-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+        padding: 75px 35px;
+    }
+
+    .property-rules-page .footer-container {
+        width: calc(100% - 50px);
+    }
+}
+
+
+/* -------------------------
+   23. SMALL MOBILE
+------------------------- */
+
+@media (max-width: 600px) {
+
+    .property-rules-page {
+        font-size: 14px;
+    }
+
+    .property-rules-page .header-container {
+        width: calc(100% - 35px);
+    }
+
+    .property-rules-page .logo {
+        font-size: 22px;
     }
 
     .property-rules-page .main-navigation {
-        gap: 12px 17px;
+        gap: 10px 17px;
     }
 
     .property-rules-page .main-navigation a {
         font-size: 10px;
     }
 
+    .property-rules-page .rules-container {
+        width: calc(100% - 38px);
+    }
+
+    .property-rules-page .rules-hero {
+        min-height: 550px;
+    }
+
+    .property-rules-page .rules-hero-content {
+        width: calc(100% - 42px);
+        padding: 75px 0 100px;
+    }
+
+    .property-rules-page .rules-hero h1 {
+        font-size: clamp(43px, 11vw, 59px);
+    }
+
+    .property-rules-page .rules-hero-description {
+        font-size: 12px;
+    }
+
+    .property-rules-page .rules-hero-index {
+        right: 21px;
+        bottom: 25px;
+        font-size: 8px;
+    }
+
+    .property-rules-page .rules-intro {
+        padding: 65px 0;
+    }
+
+    .property-rules-page .rules-intro-label {
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 35px;
+    }
+
+    .property-rules-page .rules-index {
+        text-align: right;
+        font-size: 8px;
+    }
+
+    .property-rules-page .rules-intro-heading h2 {
+        font-size: 42px;
+    }
+
+    .property-rules-page .rules-intro-text > p {
+        font-size: 13px;
+    }
+
+    .property-rules-page .rules-article {
+        padding: 60px 0;
+    }
+
+    .property-rules-page .rules-article-layout {
+        gap: 45px;
+    }
+
+    .property-rules-page .rules-toc {
+        grid-template-columns: 1fr;
+    }
+
+    .property-rules-page .rules-section {
+        padding-bottom: 50px;
+        margin-bottom: 50px;
+    }
+
+    .property-rules-page .rules-section-heading {
+        gap: 12px;
+        margin-bottom: 23px;
+    }
+
+    .property-rules-page .rules-section-heading h2 {
+        font-size: 30px;
+    }
+
+    .property-rules-page .rules-section-number {
+        width: 39px;
+        height: 39px;
+        font-size: 15px;
+    }
+
+    .property-rules-page .rules-section > p {
+        font-size: 12px;
+    }
+
+    .property-rules-page .rules-subheading {
+        font-size: 20px;
+    }
+
+    .property-rules-page .rules-info-card {
+        padding: 22px;
+    }
+
+    .property-rules-page .rules-vat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .property-rules-page .rules-vat-card {
+        padding: 22px;
+    }
+
+    .property-rules-page .rules-area-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .property-rules-page .rules-area-card {
+        min-height: 100px;
+    }
+
+    .property-rules-page .rules-area-card strong {
+        font-size: 30px;
+    }
+
+    .property-rules-page .rules-surcharge {
+        grid-template-columns: 1fr;
+        padding: 23px;
+    }
+
+    .property-rules-page .rules-surcharge-label,
+    .property-rules-page .rules-surcharge > strong,
+    .property-rules-page .rules-surcharge > p,
+    .property-rules-page .rules-surcharge > ul {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .property-rules-page .rules-surcharge > strong {
+        font-size: 31px;
+    }
+
+    .property-rules-page .rules-effective-date {
+        grid-template-columns: 1fr auto;
+        padding: 19px;
+    }
+
+    .property-rules-page .rules-effective-date > span {
+        font-size: 8px;
+    }
+
+    .property-rules-page .rules-effective-date > strong {
+        font-size: 32px;
+    }
+
+    .property-rules-page .rules-rate-breakdown {
+        padding: 0 17px;
+    }
+
+    .property-rules-page .rules-sale-rates {
+        grid-template-columns: 1fr;
+    }
+
+    .property-rules-page .rules-sale-rates > .rules-sale-total {
+        grid-column: 1;
+    }
+
+    .property-rules-page .rules-check-list {
+        grid-template-columns: 1fr;
+        padding: 8px 20px;
+    }
+
+    .property-rules-page .rules-document-item {
+        grid-template-columns: 32px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .property-rules-page .rules-summary {
+        padding: 65px 0;
+    }
+
+    .property-rules-page .rules-summary-heading h2 {
+        font-size: 43px;
+    }
+
+    .property-rules-page .rules-summary-list {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .property-rules-page .rules-summary-item {
+        grid-template-columns: 35px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .property-rules-page .rules-summary-item h3 {
+        font-size: 19px;
+    }
+
+    .property-rules-page .rules-conclusion {
+        padding: 65px 0;
+    }
+
+    .property-rules-page .rules-conclusion-heading h2 {
+        font-size: 43px;
+    }
+
+    .property-rules-page .rules-final-disclaimer {
+        margin-top: 45px;
+    }
+
+    .property-rules-page .rules-cta {
+        padding: 65px 22px;
+    }
+
+    .property-rules-page .rules-cta h2 {
+        font-size: 38px;
+    }
+
+    .property-rules-page .rules-cta-link {
+        width: 100%;
+        min-width: 0;
+        justify-content: space-between;
+    }
+
     .property-rules-page .site-footer {
-        padding-top: 45px;
+        padding-top: 50px;
+    }
+
+    .property-rules-page .footer-container {
+        width: calc(100% - 40px);
+    }
+
+    .property-rules-page .footer-links {
+        gap: 15px 22px;
+    }
+}
+
+
+/* -------------------------
+   24. ACCESSIBILITY
+------------------------- */
+
+.property-rules-page a:focus-visible {
+    outline: 2px solid var(--rules-gold);
+    outline-offset: 4px;
+}
+
+.property-rules-page a,
+.property-rules-page .rules-vat-card {
+    -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .property-rules-page *,
+    .property-rules-page *::before,
+    .property-rules-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
