@@ -1,1 +1,1105 @@
 
+/* =========================================
+   HOW TO BUY PROPERTY — ATELIER
+   Page-specific stylesheet
+========================================= */
+
+.how-to-buy-page {
+    --buy-bg: #F6F7F4;
+    --buy-card: #E5EBE6;
+    --buy-green: #1E4638;
+    --buy-green-light: #4D7C6B;
+    --buy-text: #141D1A;
+    --buy-muted: #68756E;
+    --buy-border: rgba(30, 70, 56, 0.16);
+    --buy-gold: #C59B5F;
+
+    background: var(--buy-bg);
+    color: var(--buy-text);
+    overflow-x: hidden;
+}
+
+.how-to-buy-page * {
+    box-sizing: border-box;
+}
+
+.how-to-buy-page a {
+    text-decoration: none;
+}
+
+.how-to-buy-page img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.how-to-buy-page .site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+    background: rgba(246, 247, 244, 0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.how-to-buy-page .header-container {
+    width: min(1440px, calc(100% - 100px));
+    min-height: 88px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.how-to-buy-page .logo {
+    color: var(--buy-green);
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.how-to-buy-page .logo span {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.how-to-buy-page .main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.how-to-buy-page .main-navigation a {
+    color: var(--buy-text);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.how-to-buy-page .main-navigation a:hover,
+.how-to-buy-page .main-navigation a.active {
+    color: var(--buy-green-light);
+}
+
+.how-to-buy-page .header-consultation {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 21px;
+    border-radius: 50px;
+    background: var(--buy-green);
+    color: #fff;
+    font-size: 11px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.how-to-buy-page .header-consultation:hover {
+    background: var(--buy-green-light);
+    transform: translateY(-2px);
+}
+
+.how-to-buy-page .header-consultation span {
+    font-size: 16px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.buy-hero {
+    position: relative;
+    min-height: 760px;
+    height: 100svh;
+    max-height: 1050px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--buy-green);
+}
+
+.buy-hero-background,
+.buy-hero-overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.buy-hero-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.buy-hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(12, 32, 25, 0.84) 0%,
+            rgba(12, 32, 25, 0.65) 43%,
+            rgba(12, 32, 25, 0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(12, 32, 25, 0.35),
+            transparent 45%
+        );
+}
+
+.buy-hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(1440px, calc(100% - 100px));
+    margin: 70px auto 0;
+    color: #fff;
+    max-width: 1440px;
+}
+
+.buy-eyebrow {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.buy-hero .buy-eyebrow {
+    color: rgba(255, 255, 255, 0.76);
+}
+
+.buy-hero .buy-eyebrow span {
+    color: var(--buy-gold);
+    margin: 0 8px;
+}
+
+.buy-hero h1 {
+    max-width: 900px;
+    margin: 34px 0 25px;
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(58px, 7.5vw, 112px);
+    line-height: 0.99;
+    letter-spacing: -4px;
+}
+
+.buy-hero h1 span {
+    display: block;
+    color: #D8E4DA;
+    font-style: italic;
+}
+
+.buy-hero-description {
+    max-width: 530px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.buy-hero-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 42px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: gap 0.3s ease;
+}
+
+.buy-hero-link:hover {
+    gap: 43px;
+}
+
+.buy-hero-link span {
+    font-size: 19px;
+}
+
+.buy-hero-index {
+    position: absolute;
+    z-index: 2;
+    bottom: 45px;
+    right: 55px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.buy-hero-index span:first-child {
+    color: #fff;
+}
+
+
+/* =========================================
+   SHARED CONTAINER
+========================================= */
+
+.buy-container {
+    width: min(1320px, calc(100% - 100px));
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.buy-intro {
+    padding: 130px 0 145px;
+    background: var(--buy-bg);
+}
+
+.buy-intro-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--buy-border);
+}
+
+.buy-intro-label .buy-eyebrow {
+    color: var(--buy-green-light);
+}
+
+.buy-small-index {
+    color: var(--buy-muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.buy-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 100px;
+    padding-top: 70px;
+    align-items: start;
+}
+
+.buy-intro-heading h2 {
+    max-width: 650px;
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 5.5vw, 76px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.buy-intro-heading h2 span {
+    display: block;
+    color: var(--buy-green-light);
+    font-style: italic;
+}
+
+.buy-intro-text {
+    padding-top: 8px;
+}
+
+.buy-intro-text p {
+    color: #58645D;
+    font-size: 14px;
+    line-height: 1.95;
+    margin: 0 0 22px;
+}
+
+.buy-intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.buy-process {
+    padding: 125px 0 140px;
+    background: #E9EEE9;
+}
+
+.buy-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 60px;
+    padding-bottom: 65px;
+    border-bottom: 1px solid var(--buy-border);
+}
+
+.buy-section-heading .buy-eyebrow {
+    color: var(--buy-green-light);
+}
+
+.buy-section-heading h2 {
+    margin: 20px 0 0;
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+}
+
+.buy-section-heading > p {
+    max-width: 320px;
+    color: var(--buy-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 5px;
+}
+
+
+/* =========================================
+   STEPS
+========================================= */
+
+.buy-steps-list {
+    padding-top: 15px;
+}
+
+.buy-step {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 65px;
+    padding: 57px 0 65px;
+    border-bottom: 1px solid var(--buy-border);
+    position: relative;
+}
+
+.buy-step-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.buy-step-number {
+    font-family: Georgia, serif;
+    color: var(--buy-green);
+    font-size: 66px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.buy-step-caption {
+    color: var(--buy-green-light);
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.buy-step-content {
+    max-width: 780px;
+    padding-top: 3px;
+}
+
+.buy-step-content h3 {
+    margin: 0 0 22px;
+    color: var(--buy-green);
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.buy-step-content p {
+    max-width: 760px;
+    margin: 0 0 17px;
+    color: #59665E;
+    font-size: 13px;
+    line-height: 1.95;
+}
+
+.buy-step-content p:last-child {
+    margin-bottom: 0;
+}
+
+.buy-list-intro {
+    margin-top: 25px !important;
+    color: var(--buy-text) !important;
+}
+
+.buy-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.buy-check-list li {
+    position: relative;
+    padding-left: 27px;
+    color: #59665E;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.buy-check-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--buy-green-light);
+}
+
+.buy-step-final {
+    border-bottom: none;
+    padding-bottom: 20px;
+}
+
+
+/* =========================================
+   COSTS
+========================================= */
+
+.buy-costs {
+    padding: 135px 0 145px;
+    background: var(--buy-bg);
+}
+
+.buy-costs-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 55px;
+}
+
+.buy-costs-heading .buy-eyebrow {
+    color: var(--buy-green-light);
+}
+
+.buy-costs-heading h2 {
+    max-width: 680px;
+    margin: 20px 0 0;
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+}
+
+.buy-costs-heading > p {
+    max-width: 350px;
+    color: var(--buy-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0 0 5px;
+}
+
+.buy-costs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.buy-cost-card {
+    position: relative;
+    min-height: 290px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #E8EDE8;
+    border: 1px solid rgba(30, 70, 56, 0.08);
+    border-radius: 3px;
+    overflow: hidden;
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.buy-cost-card:hover {
+    transform: translateY(-6px);
+    background: #E1E9E2;
+    box-shadow: 0 18px 40px rgba(30, 70, 56, 0.07);
+}
+
+.buy-cost-number {
+    position: absolute;
+    top: 24px;
+    right: 28px;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: rgba(30, 70, 56, 0.16);
+}
+
+.buy-cost-category {
+    color: var(--buy-green-light);
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.buy-cost-card h3 {
+    margin: 48px 0 16px;
+    max-width: 280px;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 400;
+    color: var(--buy-green);
+}
+
+.buy-cost-card p {
+    max-width: 340px;
+    margin: 0;
+    color: var(--buy-muted);
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+.buy-cost-card-wide {
+    grid-column: span 2;
+    background: var(--buy-green);
+}
+
+.buy-cost-card-wide:hover {
+    background: #285644;
+}
+
+.buy-cost-card-wide .buy-cost-number {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.buy-cost-card-wide .buy-cost-category {
+    color: #D8C29D;
+}
+
+.buy-cost-card-wide h3 {
+    color: #fff;
+    max-width: 450px;
+}
+
+.buy-cost-card-wide p {
+    color: rgba(255, 255, 255, 0.72);
+    max-width: 520px;
+}
+
+.buy-costs-note {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 30px;
+    align-items: start;
+    margin-top: 35px;
+    padding: 25px 30px;
+    border: 1px solid var(--buy-border);
+}
+
+.buy-costs-note span {
+    color: var(--buy-green-light);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.buy-costs-note p {
+    margin: 0;
+    color: var(--buy-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.buy-bottom-cta {
+    position: relative;
+    padding: 115px max(50px, calc((100% - 1320px) / 2));
+    background:
+        radial-gradient(
+            ellipse at 85% 20%,
+            rgba(77, 124, 107, 0.45),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #173B30, #244F40);
+    color: #fff;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 70px;
+    overflow: hidden;
+}
+
+.buy-bottom-cta::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: 10%;
+    top: -330px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 43% 57% 62% 38% / 42% 38% 62% 58%;
+    transform: rotate(25deg);
+    pointer-events: none;
+}
+
+.buy-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.buy-cta-content .buy-eyebrow {
+    color: #D8C29D;
+}
+
+.buy-cta-content h2 {
+    margin: 25px 0 22px;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5.5vw, 72px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+}
+
+.buy-cta-content h2 span {
+    display: block;
+    color: #C5D6C9;
+    font-style: italic;
+}
+
+.buy-cta-content p {
+    max-width: 490px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.buy-cta-link {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    padding: 19px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.buy-cta-link:hover {
+    background: #fff;
+    color: var(--buy-green);
+}
+
+.buy-cta-link span {
+    font-size: 18px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.how-to-buy-page .site-footer {
+    background: #132E25;
+    color: #fff;
+    padding: 65px 0 30px;
+}
+
+.how-to-buy-page .footer-container {
+    width: min(1440px, calc(100% - 100px));
+    margin: 0 auto;
+}
+
+.how-to-buy-page .footer-brand {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    letter-spacing: 3px;
+}
+
+.how-to-buy-page .footer-brand span {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.how-to-buy-page .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.how-to-buy-page .footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 11px;
+    transition: color 0.3s ease;
+}
+
+.how-to-buy-page .footer-links a:hover {
+    color: #fff;
+}
+
+.how-to-buy-page .footer-copyright {
+    padding-top: 25px;
+    margin: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .how-to-buy-page .header-container {
+        width: calc(100% - 60px);
+    }
+
+    .how-to-buy-page .main-navigation {
+        gap: 17px;
+    }
+
+    .how-to-buy-page .main-navigation a {
+        font-size: 10px;
+    }
+
+    .buy-hero-content {
+        width: calc(100% - 80px);
+    }
+
+    .buy-container {
+        width: calc(100% - 80px);
+    }
+
+    .buy-intro-grid {
+        gap: 55px;
+    }
+
+    .buy-step {
+        grid-template-columns: 160px 1fr;
+        gap: 45px;
+    }
+
+    .buy-cost-card {
+        padding: 26px;
+    }
+
+    .buy-bottom-cta {
+        padding: 100px 40px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .how-to-buy-page .header-container {
+        width: calc(100% - 36px);
+        min-height: 75px;
+    }
+
+    .how-to-buy-page .logo {
+        font-size: 22px;
+    }
+
+    .how-to-buy-page .main-navigation {
+        display: none;
+    }
+
+    .how-to-buy-page .header-consultation {
+        padding: 12px 16px;
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    .buy-hero {
+        min-height: 720px;
+        height: 90svh;
+        max-height: 900px;
+    }
+
+    .buy-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(12, 32, 25, 0.83),
+                rgba(12, 32, 25, 0.4)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(12, 32, 25, 0.4),
+                transparent
+            );
+    }
+
+    .buy-hero-content {
+        width: calc(100% - 44px);
+        margin-top: 60px;
+    }
+
+    .buy-hero h1 {
+        font-size: clamp(48px, 12vw, 76px);
+        letter-spacing: -2px;
+        margin: 28px 0 23px;
+    }
+
+    .buy-hero-description {
+        max-width: 440px;
+        font-size: 12px;
+        line-height: 1.85;
+    }
+
+    .buy-hero-index {
+        right: 24px;
+        bottom: 25px;
+    }
+
+    .buy-container {
+        width: calc(100% - 44px);
+    }
+
+    .buy-intro {
+        padding: 85px 0 95px;
+    }
+
+    .buy-intro-label {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .buy-small-index {
+        font-size: 8px;
+    }
+
+    .buy-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 45px;
+    }
+
+    .buy-intro-heading h2 {
+        font-size: clamp(42px, 10vw, 62px);
+    }
+
+    .buy-intro-text p {
+        font-size: 13px;
+    }
+
+    .buy-process {
+        padding: 85px 0 95px;
+    }
+
+    .buy-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        padding-bottom: 40px;
+    }
+
+    .buy-section-heading h2 {
+        font-size: 43px;
+    }
+
+    .buy-section-heading > p {
+        max-width: 440px;
+    }
+
+    .buy-step {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 38px 0 43px;
+    }
+
+    .buy-step-side {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .buy-step-number {
+        font-size: 49px;
+    }
+
+    .buy-step-caption {
+        font-size: 8px;
+    }
+
+    .buy-step-content h3 {
+        font-size: 29px;
+        margin-bottom: 17px;
+    }
+
+    .buy-step-content p,
+    .buy-check-list li {
+        font-size: 12px;
+    }
+
+    .buy-costs {
+        padding: 90px 0 95px;
+    }
+
+    .buy-costs-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        margin-bottom: 35px;
+    }
+
+    .buy-costs-heading h2 {
+        font-size: 43px;
+    }
+
+    .buy-costs-heading > p {
+        max-width: 450px;
+    }
+
+    .buy-costs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .buy-cost-card {
+        min-height: 275px;
+        padding: 22px;
+    }
+
+    .buy-cost-card h3 {
+        font-size: 23px;
+        margin-top: 45px;
+    }
+
+    .buy-cost-card p {
+        font-size: 11px;
+    }
+
+    .buy-cost-card-wide {
+        grid-column: span 2;
+        min-height: 230px;
+    }
+
+    .buy-costs-note {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 22px;
+    }
+
+    .buy-bottom-cta {
+        padding: 85px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+
+    .buy-cta-content h2 {
+        font-size: 46px;
+    }
+
+    .buy-cta-link {
+        font-size: 9px;
+    }
+
+    .how-to-buy-page .footer-container {
+        width: calc(100% - 44px);
+    }
+
+    .how-to-buy-page .footer-links {
+        gap: 18px 23px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .buy-hero {
+        min-height: 680px;
+    }
+
+    .buy-hero h1 {
+        font-size: 46px;
+    }
+
+    .buy-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .buy-costs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buy-cost-card,
+    .buy-cost-card-wide {
+        grid-column: span 1;
+        min-height: 230px;
+    }
+
+    .buy-cost-card h3 {
+        font-size: 25px;
+    }
+
+    .buy-cta-content h2 {
+        font-size: 39px;
+    }
+
+    .buy-intro-heading h2,
+    .buy-section-heading h2,
+    .buy-costs-heading h2 {
+        font-size: 39px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .how-to-buy-page *,
+    .how-to-buy-page *::before,
+    .how-to-buy-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
