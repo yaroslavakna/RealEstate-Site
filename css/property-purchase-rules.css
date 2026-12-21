@@ -1433,3 +1433,219 @@
     }
 }
 
+
+/* =========================================================
+   COMPLETE PAGE ISOLATION
+   ========================================================= */
+
+.property-rules-page {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    background: #F6F7F4;
+    color: #141D1A;
+}
+
+.property-rules-page,
+.property-rules-page * {
+    box-sizing: border-box;
+}
+
+.property-rules-page h1,
+.property-rules-page h2,
+.property-rules-page h3,
+.property-rules-page h4,
+.property-rules-page p,
+.property-rules-page ul,
+.property-rules-page ol {
+    margin-top: 0;
+}
+
+.property-rules-page button,
+.property-rules-page input,
+.property-rules-page textarea {
+    font: inherit;
+}
+
+.property-rules-page a {
+    text-decoration: none;
+}
+
+.property-rules-page .site-header {
+    position: relative;
+    z-index: 50;
+    width: 100%;
+    height: auto;
+    min-height: 82px;
+    margin: 0;
+    padding: 0;
+    background: #F6F7F4;
+    border-bottom: 1px solid rgba(30, 70, 56, 0.12);
+    box-shadow: none;
+}
+
+.property-rules-page .header-container {
+    width: calc(100% - 80px);
+    max-width: 1440px;
+    min-height: 82px;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.property-rules-page .logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    color: #1E4638;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+}
+
+.property-rules-page .main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.property-rules-page .main-navigation a {
+    color: #26372F;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    transition: color 0.25s ease;
+}
+
+.property-rules-page .main-navigation a:hover {
+    color: #4D7C6B;
+}
+
+.property-rules-page .header-consultation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 50px;
+    background: #1E4638;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: background 0.25s ease;
+}
+
+.property-rules-page .header-consultation:hover {
+    background: #4D7C6B;
+}
+
+.property-rules-page .site-footer {
+    width: 100%;
+    margin: 0;
+    padding: 65px 0 25px;
+    background: #1E4638;
+    color: #fff;
+}
+
+.property-rules-page .footer-container {
+    width: calc(100% - 80px);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.property-rules-page .footer-brand {
+    color: #fff;
+}
+
+.property-rules-page .footer-brand p {
+    max-width: 360px;
+    color: rgba(255,255,255,0.68);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.property-rules-page .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.property-rules-page .footer-links a {
+    color: rgba(255,255,255,0.8);
+    font-size: 11px;
+    transition: color 0.2s ease;
+}
+
+.property-rules-page .footer-links a:hover {
+    color: #E3C49A;
+}
+
+.property-rules-page .footer-copyright {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.17);
+    color: rgba(255,255,255,0.55);
+    font-size: 10px;
+}
+
+/* Mobile header and footer */
+
+@media (max-width: 800px) {
+    .property-rules-page .header-container {
+        width: calc(100% - 40px);
+        flex-wrap: wrap;
+        padding: 18px 0;
+    }
+
+    .property-rules-page .main-navigation {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    .property-rules-page .footer-container {
+        width: calc(100% - 40px);
+    }
+}
+
+@media (max-width: 480px) {
+    .property-rules-page .header-container {
+        gap: 15px;
+    }
+
+    .property-rules-page .logo {
+        font-size: 21px;
+    }
+
+    .property-rules-page .header-consultation {
+        padding: 11px 14px;
+        font-size: 9px;
+    }
+
+    .property-rules-page .main-navigation {
+        gap: 12px 17px;
+    }
+
+    .property-rules-page .main-navigation a {
+        font-size: 10px;
+    }
+
+    .property-rules-page .site-footer {
+        padding-top: 45px;
+    }
+}
