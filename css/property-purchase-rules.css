@@ -1986,58 +1986,93 @@
     }
 }
 
-/* FIX: SECTION NUMBERS AND INTRO ALIGNMENT */
+/* FIX 1 — KEEP SECTION NUMBERS ROUND */
 
-.property-rules-page #section-02,
-.property-rules-page #section-02 ~ .rules-section {
-    position: relative;
-    text-align: center !important;
+.property-rules-page .rules-section-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    text-align: center;
 }
 
-/* Section heading and number */
+.property-rules-page .rules-section-number {
+    display: flex;
+    width: 52px !important;
+    min-width: 52px !important;
+    max-width: 52px !important;
+    height: 52px !important;
+    min-height: 52px !important;
+    max-height: 52px !important;
+    flex: 0 0 52px !important;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+/* FIX 2 — CENTER SECTION HEADINGS */
+
 .property-rules-page #section-02 .rules-section-heading,
 .property-rules-page #section-02 ~ .rules-section .rules-section-heading {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center !important;
     justify-content: center;
-    text-align: center !important;
+    position: relative;
+    padding: 0 65px;
 }
 
-/* Number: 02, 03, 04... */
+.property-rules-page #section-02 .rules-section-heading > div,
+.property-rules-page #section-02 ~ .rules-section .rules-section-heading > div {
+    width: 100%;
+    text-align: center;
+}
+
 .property-rules-page #section-02 .rules-section-number,
 .property-rules-page #section-02 ~ .rules-section .rules-section-number {
-    display: block;
-    width: 100%;
-    text-align: center !important;
-    margin: 0 auto 12px;
+    position: absolute;
+    right: 0;
+    top: 0;
 }
 
-/* Section title */
-.property-rules-page #section-02 .rules-section-heading h2,
-.property-rules-page #section-02 ~ .rules-section .rules-section-heading h2 {
-    width: 100%;
-    text-align: center !important;
-    margin-left: auto;
-    margin-right: auto;
-}
+/* CENTER SECTION INTRO TEXT */
 
-/* Introductory description */
-.property-rules-page #section-02 .rules-section-intro,
-.property-rules-page #section-02 ~ .rules-section .rules-section-intro {
-    display: block;
-    width: 100%;
-    max-width: 950px;
-    margin: 0 auto 30px !important;
-    text-align: center !important;
-}
-
-/* Generic first paragraph under section heading */
 .property-rules-page #section-02 > p:first-of-type,
 .property-rules-page #section-02 ~ .rules-section > p:first-of-type {
-    width: 100%;
     max-width: 950px;
-    margin: 0 auto 30px !important;
-    text-align: center !important;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* FIX 3 — CENTER SUMMARY DESCRIPTION */
+
+.property-rules-page .rules-summary-heading {
+    text-align: center;
+}
+
+.property-rules-page .rules-summary-heading > p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .property-rules-page #section-02 .rules-section-heading,
+    .property-rules-page #section-02 ~ .rules-section .rules-section-heading {
+        padding: 0 45px;
+    }
+
+    .property-rules-page #section-02 .rules-section-number,
+    .property-rules-page #section-02 ~ .rules-section .rules-section-number {
+        width: 39px !important;
+        min-width: 39px !important;
+        max-width: 39px !important;
+        height: 39px !important;
+        min-height: 39px !important;
+        max-height: 39px !important;
+        flex-basis: 39px !important;
+    }
 }
