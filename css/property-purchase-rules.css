@@ -1744,3 +1744,244 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+/* =========================================
+   FULL-WIDTH CENTERED CONTENT
+   FROM PURCHASE COSTS (SECTION 02)
+========================================= */
+
+/* Разделяем первую статью и последующие */
+.property-rules-page .rules-article-layout {
+    display: grid;
+    grid-template-columns: 255px minmax(0, 1fr);
+    gap: 65px;
+    align-items: start;
+}
+
+/* Позволяем статьям стать отдельными элементами сетки */
+.property-rules-page .rules-sections {
+    display: contents;
+}
+
+/* Первый раздел остаётся справа от содержания */
+.property-rules-page #section-01 {
+    grid-column: 2;
+}
+
+/* Начиная с PURCHASE COSTS — на всю ширину */
+.property-rules-page #section-02,
+.property-rules-page #section-02 ~ .rules-section {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    text-align: center;
+}
+
+/* Заголовки разделов */
+.property-rules-page #section-02 .rules-section-heading,
+.property-rules-page #section-02 ~ .rules-section .rules-section-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.property-rules-page #section-02 .rules-section-heading h2,
+.property-rules-page #section-02 ~ .rules-section .rules-section-heading h2 {
+    max-width: 1050px;
+    margin: 0 auto;
+    font-size: clamp(34px, 4vw, 54px);
+}
+
+.property-rules-page #section-02 .rules-section-label,
+.property-rules-page #section-02 ~ .rules-section .rules-section-label {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+/* Основной текст */
+.property-rules-page #section-02 > p,
+.property-rules-page #section-02 ~ .rules-section > p {
+    max-width: 950px;
+    margin: 0 auto 25px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Налоговые блоки */
+.property-rules-page #section-02 .rules-tax-item,
+.property-rules-page #section-02 ~ .rules-section .rules-tax-item {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+.property-rules-page #section-02 .rules-tax-heading,
+.property-rules-page #section-02 ~ .rules-section .rules-tax-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.property-rules-page #section-02 .rules-tax-heading h3,
+.property-rules-page #section-02 ~ .rules-section .rules-tax-heading h3 {
+    font-size: 27px;
+}
+
+.property-rules-page #section-02 .rules-tax-item p,
+.property-rules-page #section-02 ~ .rules-section .rules-tax-item p {
+    max-width: 900px;
+    margin: 0 auto 15px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Карточки и информационные панели */
+.property-rules-page #section-02 .rules-info-card,
+.property-rules-page #section-02 ~ .rules-section .rules-info-card,
+.property-rules-page #section-02 .rules-highlight-panel,
+.property-rules-page #section-02 ~ .rules-section .rules-highlight-panel,
+.property-rules-page #section-02 .rules-professional-note,
+.property-rules-page #section-02 ~ .rules-section .rules-professional-note {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.property-rules-page #section-02 .rules-info-card p,
+.property-rules-page #section-02 ~ .rules-section .rules-info-card p,
+.property-rules-page #section-02 .rules-highlight-panel p,
+.property-rules-page #section-02 ~ .rules-section .rules-highlight-panel p {
+    text-align: center;
+}
+
+/* Подзаголовки */
+.property-rules-page #section-02 .rules-subheading,
+.property-rules-page #section-02 ~ .rules-section .rules-subheading {
+    margin: 45px auto 22px;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Списки — располагаем по центру */
+.property-rules-page #section-02 .rules-list,
+.property-rules-page #section-02 ~ .rules-section .rules-list {
+    width: fit-content;
+    max-width: 950px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+/* Сетки карточек */
+.property-rules-page #section-02 .rules-vat-grid,
+.property-rules-page #section-02 ~ .rules-section .rules-vat-grid,
+.property-rules-page #section-02 .rules-area-grid,
+.property-rules-page #section-02 ~ .rules-section .rules-area-grid,
+.property-rules-page #section-02 .rules-document-list,
+.property-rules-page #section-02 ~ .rules-section .rules-document-list,
+.property-rules-page #section-02 .rules-check-list,
+.property-rules-page #section-02 ~ .rules-section .rules-check-list {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Небольшие панели с суммами и ставками */
+.property-rules-page #section-02 .rules-effective-date,
+.property-rules-page #section-02 ~ .rules-section .rules-effective-date,
+.property-rules-page #section-02 .rules-surcharge,
+.property-rules-page #section-02 ~ .rules-section .rules-surcharge,
+.property-rules-page #section-02 .rules-rate-breakdown,
+.property-rules-page #section-02 ~ .rules-section .rules-rate-breakdown,
+.property-rules-page #section-02 .rules-sale-rates,
+.property-rules-page #section-02 ~ .rules-section .rules-sale-rates {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Summary */
+.property-rules-page .rules-summary {
+    text-align: center;
+}
+
+.property-rules-page .rules-summary-heading {
+    max-width: 950px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.property-rules-page .rules-summary-list {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Conclusion */
+.property-rules-page .rules-conclusion {
+    text-align: center;
+}
+
+.property-rules-page .rules-conclusion-grid {
+    display: block;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.property-rules-page .rules-conclusion-heading {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.property-rules-page .rules-conclusion-text {
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.property-rules-page .rules-final-disclaimer {
+    max-width: 1100px;
+    margin: 50px auto 0;
+    text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+    .property-rules-page .rules-article-layout {
+        display: block;
+    }
+
+    .property-rules-page .rules-sidebar {
+        margin-bottom: 45px;
+    }
+
+    .property-rules-page .rules-sections {
+        display: block;
+    }
+
+    .property-rules-page #section-01 {
+        width: 100%;
+    }
+
+    .property-rules-page #section-02 .rules-section-heading h2,
+    .property-rules-page #section-02 ~ .rules-section .rules-section-heading h2 {
+        font-size: clamp(29px, 7vw, 42px);
+    }
+
+    .property-rules-page #section-02 .rules-vat-grid,
+    .property-rules-page #section-02 ~ .rules-section .rules-vat-grid {
+        grid-template-columns: 1fr;
+    }
+}
